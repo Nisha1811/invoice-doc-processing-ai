@@ -1,0 +1,48 @@
+Invoice # 292329
+Email: brian@brianbossierdesign com
+Call: +1-623-777-9044
+Fax: +012340-908-890
+Client Information
+AIAP
+Address: 7321 Commercial Blvd East,Arlington,76001
+Call: +1-908-567-0987
+Email: info@clientdomain.com
+Payment Details
+Bill Amount: $9904
+Bill Date:
+5,2023
+Payment Status: Paid
+Delivery Date:
+5, 2023
+Purchase Date: Sept: 15, 2023
+ITEM
+Quantity
+Unit Price
+Sub Total
+Pxrabyder
+Portable
+S1181
+S1181
+System
+3M 13084 Finesse-it
+2
+S69
+8138
+Finishing
+3M 2308 Masking Tape
+S5
+S5
+36mm x 55m
+3M 501 Filter Retainer
+S21
+S21
+3M 5490 PTFE Film
+2
+8158
+S316
+Total Amount:S5881
+Tax: $ 90 (10% on bill)
+Bill Amount: S9904
+Aug:
+Aug:
+Tape

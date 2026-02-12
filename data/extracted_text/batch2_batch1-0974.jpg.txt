@@ -1,0 +1,98 @@
+Invoice
+no: 46405643
+Date of issue:
+05/16/2018
+Seller:
+Client:
+Wilson Inc
+Burke-Nelson
+52843 Tyler Track Suite 591
+9539 Jennifer Pass Apt: 228
+Lanemouth, ID 13638
+Erikfort; GA 55885
+Tax Id: 953-81-6559
+Tax Id: 937-71-9555
+IBAN: GB93QVUL88882887593544
+ITEMS
+No.
+Description
+Qty
+UM
+Net price
+Net worth
+VAT [%]
+Gross
+worth
+1
+Sony PlayStation 5 Disc Edition
+1,00
+each
+1 200,00
+1 200,00
+10%
+1 320,00
+Console Preorder
+Spiderman:
+MM Day One Confirm
+2
+PocketGo Bittboy v2 White
+3,00
+each
+39,00
+117,00
+10%
+128,70
+Retro Video Game Portable
+Console
+3.5 IPS display
+3
+PlayStation 3 12 GB
+1,00
+each
+109,99
+109,99
+10%
+120,99
+Charcoal Black Console (Used)
+Nintendo Switch Lite Gray
+5,00
+each
+135,00
+675,00
+10%
+742,50
+CONSOLE ONLY
+No
+Accessories or Charger [B5-2]
+5
+Vg PlayStation PS Vita console
+5,00
+each
+114,98
+574,90
+10%
+632,39
+PCH-11OOABO1 PCH-1100
+Crystal Black 4GB 271214
+Sony PlayStation 3 150GB
+1,00
+each
+139,99
+139,99
+10%
+153,99
+Charcoal Black Console (Used)
+SUMMARY
+VAT [%]
+Net worth
+VAT
+Gross worth
+10%
+2 816,88
+281,69
+3 098,57
+Total
+$ 2 816,88
+$ 281,69
+$ 3 098,57
+Sony

@@ -1,0 +1,57 @@
+{
+  "invoce_id": "46405643",
+  "invoice_date": "2018-05-16",
+  "due_date": null,
+  "seller": {
+    "name": "Wilson Inc",
+    "gstin": "953-81-6559",
+    "address": "52843 Tyler Track Suite 591, Lanemouth, ID 13638; GA 55885"
+  },
+  "buyer": {
+    "name": "Burke-Nelson",
+    "gstin": "937-71-9555",
+    "state": null
+  },
+  "items": [
+    {
+      "description": "Sony PlayStation 5 Disc Edition",
+      "hsn_sac": null,
+      "quantity": 1,
+      "rate": 1200.0,
+      "amount": 1200.0
+    },
+    {
+      "description": "PocketGo Bittboy v2 White",
+      "hsn_sac": null,
+      "quantity": 3,
+      "rate": 39.0,
+      "amount": 117.0
+    },
+    {
+      "description": "PlayStation 3 12 GB",
+      "hsn_sac": null,
+      "quantity": 1,
+      "rate": 109.99,
+      "amount": 109.99
+    },
+    {
+      "description": "Nintendo Switch Lite Gray",
+      "hsn_sac": null,
+      "quantity": 5,
+      "rate": 135.0,
+      "amount": 675.0
+    },
+    {
+      "description": "Vg PlayStation PS Vita console",
+      "hsn_sac": null,
+      "quantity": 1,
+      "rate": 114.98,
+      "amount": 574.9
+    }
+  ],
+  "subtotal": null,
+  "rounding": 0,
+  "total": 2816.88,
+  "currency": "INR",
+  "status": "Pending"
+}

@@ -1,0 +1,40 @@
+Invoice
+acct
+1N8CpQGmFzQxIIDx
+Invoice number
+283749
+Date of issue
+Oct. 16,2023
+Date due
+Nov. 11,2023
+acct_1NBCpQGmFzQxIIDx
+Bill to
+BIO-CIRCLE (DIV OF J.WALTER
+5977 , Trans-Canada Highway
+59967 USD due Nov. 11, 2023
+Payonline
+Description
+Quantity
+unit_price
+Amount
+3M #94 Tape Primer
+8
+8105
+S840
+3M #94 Tape Primer
+Akzo Aerodur HS37092 Primer
+2
+8168
+$336
+Akzo Aerodur HS37092 Primer
+3M EC3549 SIW Urethane Adh:
+10
+S141
+S1410
+3M EC3549 SIW Urethane Adh:
+SubTotal:
+S4392
+Total:
+S4392
+Amount due:
+S9967 USD

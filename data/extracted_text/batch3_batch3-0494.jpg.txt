@@ -1,0 +1,53 @@
+Invoice # 886417
+Email: brian@brianbossierdesign com
+Call: +1-623-777-9044
+Fax: +012340-908-890
+Client Information
+ACRO INDUSTRIES
+Address: 2 St. Clair Ave East,TORONTO,M4T 2V4
+Call: +1-908-567-0987
+Email: info@clientdomain.com
+Payment Details
+Bill Amount: $9567
+Bill Date:
+22,2023
+Payment Status: Paid
+Delivery Date:
+22, 2023
+Purchase Date:
+26,2023
+ITEM
+Quantity
+Unit Price
+Sub Total
+Akzo 463-12-8 Epoxy
+2
+S203
+S406
+Primer
+Araldite #2013 BIA
+S6
+524
+50ml DISYNG
+Loctite 9340 Hysol
+5
+S9
+$45
+Epoxy Patch
+3M Paper Masking
+3
+S83
+S249
+Log
+3M 48 Thread Sealant
+5
+S6
+$30
+Tape
+Total Amount:S9421
+Tax: $ 90 (10% on bill)
+Bill Amount: $9567
+Aug:
+Aug:
+Aug:
+Tape,

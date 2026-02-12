@@ -1,0 +1,106 @@
+{
+  "invoive_id": "468965",
+  "invoive_date": "2023-07-27",
+  "due_date": "2023-09-29",
+  "seller": {
+    "name": "AUTOLIV ELECTRONICS CANADA INC.",
+    "gstin": "",
+    "address": "7445 Birchmount Road, MARKHAM, L3R 5C2"
+  },
+  "buyer": {
+    "name": "",
+    "gstin": "",
+    "state": ""
+  },
+  "items": [
+    {
+      "description": "3M 22394 361F ROLOC",
+      "hsn_sac": "",
+      "quantity": 1,
+      "rate": 57.97,
+      "amount": 57.97
+    },
+    {
+      "description": "3XNH GR.5O",
+      "hsn_sac": "",
+      "quantity": 6,
+      "rate": 57.97,
+      "amount": 342.82
+    },
+    {
+      "description": "Dynabrade 54325",
+      "hsn_sac": "",
+      "quantity": 3,
+      "rate": 57.97,
+      "amount": 173.91
+    },
+    {
+      "description": "160-5FRR Cargo Tape",
+      "hsn_sac": "",
+      "quantity": 9,
+      "rate": 57.97,
+      "amount": 519.73
+    },
+    {
+      "description": "3M 233+ Perform:",
+      "hsn_sac": "",
+      "quantity": 83,
+      "rate": 57.97,
+      "amount": 4806.51
+    },
+    {
+      "description": "Masking",
+      "hsn_sac": "",
+      "quantity": 3,
+      "rate": 57.97,
+      "amount": 173.91
+    },
+    {
+      "description": "3M #30004 F-610-BLK",
+      "hsn_sac": "",
+      "quantity": 5,
+      "rate": 57.97,
+      "amount": 289.85
+    },
+    {
+      "description": "Gen. Pur.",
+      "hsn_sac": "",
+      "quantity": 5,
+      "rate": 57.97,
+      "amount": 289.85
+    },
+    {
+      "description": "3M EC3549 SI",
+      "hsn_sac": "",
+      "quantity": 5,
+      "rate": 57.97,
+      "amount": 289.85
+    },
+    {
+      "description": "Urethane Adh.",
+      "hsn_sac": "",
+      "quantity": 1,
+      "rate": 57.97,
+      "amount": 57.97
+    },
+    {
+      "description": "Dynabrade 58411 8\" Orb.",
+      "hsn_sac": "",
+      "quantity": 1,
+      "rate": 57.97,
+      "amount": 57.97
+    },
+    {
+      "description": "Sander",
+      "hsn_sac": "",
+      "quantity": 1,
+      "rate": 57.97,
+      "amount": 57.97
+    }
+  ],
+  "subtotal": 0,
+  "rounding": 0,
+  "total": 0,
+  "currency": "INR",
+  "status": "Pending"
+}

@@ -1,0 +1,59 @@
+Invoice
+no: 45241268
+Date of issue:
+10/25/2018
+Seller:
+Client:
+Forbes and Franklin
+Goodman-Rangel
+1091 Santana Prairie Apt: 987
+7719 Tyler Inlet
+New Michaelmouth, MI 80850
+West Robertmouth, OK 28468
+Tax Id: 954-80-9316
+Tax Id: 964-88-9231
+IBAN: GB13VITC06614709650708
+ITEMS
+No.
+Description
+Qty
+UM
+Net price
+Net worth
+VAT [%]
+Gross
+worth
+Nike Air Max 95 (GS) Athletic
+2,00
+each
+89,95
+179,90
+10%
+197,89
+Sneakers Platinum
+Grade-School Boys Size 6.5
+NEW!
+2
+Fila Boys Skele-Toes Bay RNR 3
+2,00
+each
+10,25
+20,50
+10%
+22,55
+Black Running Shoes 11
+Medium (D) Little Kid 9953
+SUMMARY
+VAT [%]
+Net worth
+VAT
+Gross worth
+10%
+200,40
+20,04
+220,44
+Total
+$ 200,40
+$ 20,04
+$ 220,44
+Terry ,

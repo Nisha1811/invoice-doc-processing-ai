@@ -1,0 +1,48 @@
+Invoice # 370596
+Email: brian@brianbossierdesign com
+Call: +1-623-777-9044
+Fax: +012340-908-890
+Client Information
+A.T. DESIGNS INS.
+Address: 70 PRODUCTION DRIVE,SCARBOROUGH,MIH 2X8
+Call: +1-908-567-0987
+Email: info@clientdomain.com
+Payment Details
+Bill Amount: $6751
+Bill Date: July 25, 2023
+Payment Status: Paid
+Delivery Date: July 25,2023
+Purchase Date:
+26,2023
+ITEM
+Quantity
+Unit Price
+Sub Total
+3M 30007 G.P. SI
+4
+S147
+S588
+610 BLK 6"
+3M 8934 Filament
+5
+S2
+$10
+Tape
+High Solid
+iccEz6xy
+S477
+$3816
+Enamel
+Loctite 5452 HP Seal
+10
+S82
+S820
+250ml
+3M 94 SPRAY, LOW
+VOC 240z
+816
+S64
+Total Amount:S3587
+Tax: $ 90 (10% on bill)
+Bill Amount: S6751
+Aug:

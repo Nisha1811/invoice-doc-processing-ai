@@ -1,0 +1,50 @@
+{
+  "invoce_id": "292329",
+  "invoice_date": "2023-09-15",
+  "due_date": "2023-05-05",
+  "seller": {
+    "name": "",
+    "gstin": "",
+    "address": "7321 Commercial Blvd East,Arlington,76001"
+  },
+  "buyer": {
+    "name": "AIAP",
+    "gstin": "",
+    "state": ""
+  },
+  "items": [
+    {
+      "description": "Portable",
+      "hsn_sac": "S1181",
+      "quantity": 2,
+      "rate": 8138,
+      "amount": 16276
+    },
+    {
+      "description": "Finishing",
+      "hsn_sac": "3M 2308 Masking Tape",
+      "quantity": 3,
+      "rate": 5,
+      "amount": 15
+    },
+    {
+      "description": "Tape",
+      "hsn_sac": "3M 501 Filter Retainer",
+      "quantity": null,
+      "rate": 21,
+      "amount": null
+    },
+    {
+      "description": "PTFE Film",
+      "hsn_sac": "3M 5490 PTFE Film",
+      "quantity": 2,
+      "rate": 8158,
+      "amount": 16316
+    }
+  ],
+  "subtotal": null,
+  "rounding": 0,
+  "total": 5881,
+  "currency": "INR",
+  "status": "Paid"
+}

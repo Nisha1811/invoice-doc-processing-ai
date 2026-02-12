@@ -1,0 +1,89 @@
+Invoice
+no: 35806662
+Date of issue:
+01/27/2021
+Seller:
+Client:
+Fields-Ward
+Matthews-Rodriguez
+6902 Patricia Greens Suite 836
+500 Timothy Mission Suite 518
+Yuborough, KS 06094
+Bethanybury, OK 31528
+Tax Id: 976-82-2285
+Tax Id: 959-86-7383
+IBAN: GB23VLPX06689426136798
+ITEMS
+No.
+Description
+Qty
+UM
+Net price
+Net worth
+VAT [%]
+Gross
+worth
+HP XW9400 AMD Dual Core
+2,00
+each
+225,00
+450,00
+10%
+495,00
+2216 2.6GHz /8GB/2SOGB/ PC
+Computer
+Desktop
+2
+SAMA RGB Gaming PC Desktop
+4,00
+each
+400,00
+1 600,00
+10%
+1 760,00
+Computer i5 3.7GHz Nvidia GTX
+1060 16GB Windows 10
+3
+Dell Desktop Computer PC
+2,00
+each
+144,99
+289,98
+10%
+318,98
+Optiplex 790 Quad Core i5 8GB
+480GB SSD Windows 10 Wifi
+CLEARANCE!!! Fast HP Desktop
+1,00
+each
+89,99
+89,99
+10%
+98,99
+Computer PC Core 2 Duo
+WINDOWS 10 + LCD
+KB + MS
+5
+Dell Desktop ComputerDIntel
+5,00
+each
+69,95
+349,75
+10%
+384,73
+Core 2 Duo 8GB 1TB HD
+[Windows 10 PC 22
+LCD Wifi
+SUMMARY
+VAT [%]
+Net worth
+VAT
+Gross worth
+10%
+2 779,72
+277,97
+3 057,69
+Total
+$ 2 779,72
+$ 277,97
+$ 3 057,69

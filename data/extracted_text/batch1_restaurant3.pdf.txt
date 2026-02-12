@@ -1,0 +1,151 @@
+Tax Invoice
+ORIGINAL For Recipient
+Tax Invoice on behalf of -
+Legal Entity Name : DIPNBITE
+Restaurant Name : Dip N Bite
+Restaurant Address : Plot A-153, North Part Yojna, Ward 29, Ramnagriya, Jagatpura, Jaipur
+Restaurant GSTIN : UNREGISTERED
+Restaurant FSSAI : 22224115000617
+Invoice No. : 25AWACFV00000515
+Invoice Date : 30/07/2025
+Customer Name : Nisha
+Delivery Address : Pg for girls, 303905
+State name & Place of Supply: Rajasthan(8)
+HSN Code : 996331
+Service Description : Restaurant Service
+Particulars
+Gross
+value
+Discount
+Net
+value
+CGST
+(Rate)
+CGST
+(INR)
+SGST
+(Rate)
+SGST
+(INR)
+Total
+1 x Cold Coffee With Choco
+Chips
+76.67
+18.751
+57.919
+2.5%
+1.448
+2.5%
+1.448
+60.815
+1 x Fried momos(8 PCS)
+120.48
+29.465
+91.015
+2.5%
+2.275
+2.5%
+2.275
+95.565
+1 x Choco lava cup
+109.52
+26.784
+82.736
+2.5%
+2.068
+2.5%
+2.068
+86.872
+Item(s) Total
+306.67
+75
+231.67
+5.791
+5.791
+243.252
+Restaurant Packaging Charge
+20
+0
+20
+2.5%
+0.5
+2.5%
+0.5
+21
+Total Value
+251.67
+6.291
+6.291
+264.252
+Amount (in words): Two Hundred Sixty Four Rupees And Twenty Five Paisa Only
+Amount of INR 264.252 settled through digital mode/payment received against Order ID: 7115028828 dated
+2025-07-30.
+Supply attracts reverse charge : No
+For ETERNAL LIMITED (FORMERLY KNOWN AS ZOMATO LIMITED)
+Eternal PAN : AADCD4946L
+Eternal CIN : L93030DL2010PLC198141
+Eternal GST : 08AADCD4946L1ZA
+Eternal FSSAI : 10019064001810
+Authorised Signatory
+Powered by TCPDF (www.tcpdf.org)
+ORIGINAL FOR RECIPIENT
+Tax Invoice
+ETERNAL LIMITED (FORMERLY KNOWN AS ZOMATO LIMITED)
+Address:
+801,802 - 8th Floor Horizon
+Tower JLN Marg, Jaipur,
+Rajasthan 302018
+PAN:
+AADCD4946L
+State:
+Rajasthan
+CIN:
+L93030DL2010PLC198141
+Email ID:
+order@zomato.com
+GSTIN:
+08AADCD4946L1ZA
+Invoice No:
+Z26RJOT009463563
+Invoice Date:
+2025-07-30
+Customer Details
+Name:
+Nisha
+GSTIN:
+UNREGISTERED
+Delivery Address:
+Pg for girls, 303905
+Place of Supply:
+Rajasthan(8)
+Service Details
+HSN Code:
+999799
+Supply Description:
+Other Services N.E.C
+Sr.No
+Particulars
+Taxable Amount
+CGST
+SGST
+Total
+Order ID :7115028828
+Order Date :2025-07-30
+1
+Platform fee
+10.00
+0.90
+0.90
+11.80
+Total
+10.00
+0.90
+0.90
+11.80
+Amount of ₹11.8 settled through digital mode/payment received against Order id (7115028828) dated (2025-07-30)
+Tax is not payable on reverse charge basis
+For Eternal Limited (formerly known as Zomato Limited)
+Authorised Signatory
+Communication Address: Pioneer Square, Ground Floor, Golf Course Extension, Gurugram, Haryana, 122102
+Please refer to https://www.zomato.com/conditions for current version of full terms & conditions which are incorporated in this invoice by reference.
+Powered by TCPDF (www.tcpdf.org)

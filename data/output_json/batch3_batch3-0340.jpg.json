@@ -1,0 +1,71 @@
+{
+  "invoice_id": null,
+  "invoice_date": null,
+  "due_date": null,
+  "seller": {
+    "name": "3M",
+    "gstin": null,
+    "address": null
+  },
+  "buyer": {
+    "name": null,
+    "gstin": null,
+    "state": null
+  },
+  "items": [
+    {
+      "description": "3M 467MP Adhesive",
+      "hsn_sac": null,
+      "quantity": 9,
+      "rate": 57.97,
+      "amount": 522.33
+    },
+    {
+      "description": "3M 06060 Perfect-it Extra",
+      "hsn_sac": null,
+      "quantity": 5,
+      "rate": 57.97,
+      "amount": 289.85
+    },
+    {
+      "description": "8671P-48 Kit for Rain",
+      "hsn_sac": null,
+      "quantity": 5,
+      "rate": 57.97,
+      "amount": 289.85
+    },
+    {
+      "description": "3M 425 Aluminum Foil",
+      "hsn_sac": null,
+      "quantity": 10,
+      "rate": 57.97,
+      "amount": 579.7
+    },
+    {
+      "description": "3M 361 Glass Cloth 2\" x",
+      "hsn_sac": null,
+      "quantity": 6,
+      "rate": 57.97,
+      "amount": 347.82
+    },
+    {
+      "description": "Dynabrade Vacuum",
+      "hsn_sac": null,
+      "quantity": 8,
+      "rate": 57.97,
+      "amount": 463.76
+    },
+    {
+      "description": "3M 06066 Perfect-It 3000",
+      "hsn_sac": null,
+      "quantity": 3,
+      "rate": 57.97,
+      "amount": 173.91
+    }
+  ],
+  "subtotal": null,
+  "rounding": 0,
+  "total": 2572.12,
+  "currency": "INR",
+  "status": "Pending"
+}

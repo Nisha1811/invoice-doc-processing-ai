@@ -1,0 +1,47 @@
+{
+  "invoice_id": "55735711",
+  "invoice_date": "2017-03-11",
+  "due_date": null,
+  "seller": {
+    "name": "Reese, Henderson and Pollard",
+    "gstin": [
+      null,
+      "988-70-7095",
+      "988-82-7811"
+    ],
+    "address": "692 Wilson View, 549 Kathleen Radial Apt: 904, Brownburgh, TN 54526, Bowmanshire, MT 87259"
+  },
+  "buyer": {
+    "name": "Mathis-Berry",
+    "gstin": null,
+    "state": ""
+  },
+  "items": [
+    {
+      "description": "24\" Sale Online Coffee",
+      "hsn_sac": null,
+      "quantity": 4,
+      "rate": 188.0,
+      "amount": 752.0
+    },
+    {
+      "description": "Table Marquetry Inlay Floral Design Christmas Gift",
+      "hsn_sac": null,
+      "quantity": 2,
+      "rate": 630.92,
+      "amount": 1261.84
+    },
+    {
+      "description": "Pietradura Inlay Room Outdoor Mosaic Decor H3143",
+      "hsn_sac": null,
+      "quantity": 1,
+      "rate": 4470.06,
+      "amount": 4470.06
+    }
+  ],
+  "subtotal": 0,
+  "rounding": 0,
+  "total": 52977.66,
+  "currency": "USD",
+  "status": "Pending"
+}

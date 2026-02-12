@@ -1,0 +1,92 @@
+{
+  "invoive_id": "842290",
+  "invoice_date": "2023-12-01",
+  "due_date": "2023-09-19",
+  "seller": {
+    "name": "Blake Montreal",
+    "gstin": "",
+    "address": "3588 boulevard Poirier, Montreal, H4R 2J5"
+  },
+  "buyer": {
+    "name": "Blake Montreal",
+    "gstin": "",
+    "state": ""
+  },
+  "items": [
+    {
+      "description": "3M SJ5302 Bumpon CLR",
+      "hsn_sac": "S291",
+      "quantity": 3,
+      "rate": 873,
+      "amount": 57.97
+    },
+    {
+      "description": "DC #3110 Silicone",
+      "hsn_sac": "S1010",
+      "quantity": 4,
+      "rate": 4040,
+      "amount": 57.97
+    },
+    {
+      "description": "3M GLARESHLD",
+      "hsn_sac": "S8",
+      "quantity": 5,
+      "rate": 40,
+      "amount": 57.97
+    },
+    {
+      "description": "Dynabrade 10673",
+      "hsn_sac": "S76",
+      "quantity": 1,
+      "rate": 532,
+      "amount": 57.97
+    },
+    {
+      "description": "Regulator",
+      "hsn_sac": "",
+      "quantity": 1,
+      "rate": 714,
+      "amount": 57.97
+    },
+    {
+      "description": "3M 420 Lead Foil Dark",
+      "hsn_sac": "8102",
+      "quantity": 1,
+      "rate": 147,
+      "amount": 57.97
+    },
+    {
+      "description": "Loctite 4981",
+      "hsn_sac": "S21",
+      "quantity": 7,
+      "rate": 147,
+      "amount": 57.97
+    },
+    {
+      "description": "3M SIB Roloc Disc 2\" A",
+      "hsn_sac": "S1",
+      "quantity": 6,
+      "rate": 147,
+      "amount": 57.97
+    },
+    {
+      "description": "VFN",
+      "hsn_sac": "",
+      "quantity": 1,
+      "rate": 147,
+      "amount": 57.97
+    },
+    {
+      "description": "3M SN11 Particulate",
+      "hsn_sac": "S60",
+      "quantity": 1,
+      "rate": 60,
+      "amount": 57.97
+    }
+  ],
+  "subtotal": 0,
+  "rounding": 0,
+  "total": 0,
+  "currency": "INR",
+  "status": "Pending"
+}

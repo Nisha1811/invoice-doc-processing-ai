@@ -1,0 +1,36 @@
+{
+  "invoice_id": "",
+  "invoice_date": "2017-06-30",
+  "due_date": "2017-07-14",
+  "seller": {
+    "name": "Kantech Solutions Private Limited",
+    "gstin": "O4ARCPD98743125",
+    "address": "Ground Floor; Building 24, 23 & 24, Bengaluru, Karnataka 560068"
+  },
+  "buyer": {
+    "name": "Vijaya Traders Private Limited",
+    "gstin": "O4ARCPD98743125",
+    "state": "Karnataka"
+  },
+  "items": [
+    {
+      "description": "Shampoo",
+      "hsn_sac": "34011111",
+      "quantity": 10000,
+      "rate": 10.0,
+      "amount": 100000.0
+    },
+    {
+      "description": "Soap",
+      "hsn_sac": "34011110",
+      "quantity": 5000,
+      "rate": 5.0,
+      "amount": 25000.0
+    }
+  ],
+  "subtotal": 125000,
+  "rounding": 0,
+  "total": 157500,
+  "currency": "INR",
+  "status": "Pending"
+}

@@ -1,0 +1,43 @@
+{
+  "invoice_id": "14037981",
+  "invoice_date": "2021-04-13",
+  "due_date": null,
+  "seller": {
+    "name": "Williams, Moore and Wang",
+    "gstin": null,
+    "address": "6912 Gonzalez Parks\nLake Petermouth, ID 35934"
+  },
+  "buyer": {
+    "name": "Berg, Lang and Maynard",
+    "gstin": null,
+    "state": "AR"
+  },
+  "items": [
+    {
+      "description": "NWT $1200 ].Crew Silk Chiffon",
+      "hsn_sac": null,
+      "quantity": 1,
+      "rate": 295.0,
+      "amount": 324.5
+    },
+    {
+      "description": "Ivory Wedding Dress with Beading",
+      "hsn_sac": null,
+      "quantity": 2,
+      "rate": 69.96,
+      "amount": 230.88
+    },
+    {
+      "description": "Vintage AGB Black Velvet Maxi",
+      "hsn_sac": null,
+      "quantity": 3,
+      "rate": 295.0,
+      "amount": 209.88
+    }
+  ],
+  "subtotal": 0,
+  "rounding": 0,
+  "total": 504.88,
+  "currency": "INR",
+  "status": "Pending"
+}

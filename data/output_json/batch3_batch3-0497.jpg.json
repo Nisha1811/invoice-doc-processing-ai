@@ -1,0 +1,57 @@
+{
+  "invoice_id": "472312",
+  "invoice_date": "2023-07-28",
+  "due_date": null,
+  "seller": {
+    "name": "BRIAN BOSSIER DESIGN",
+    "gstin": "",
+    "address": "70 Haist Avenue, WOODBRIDGE,LAL 5V4"
+  },
+  "buyer": {
+    "name": "CONSTRUCTION CONTROL INC.",
+    "gstin": "",
+    "state": "LAL"
+  },
+  "items": [
+    {
+      "description": "Dynabrade 15026",
+      "hsn_sac": "",
+      "quantity": 3,
+      "rate": 42,
+      "amount": 126
+    },
+    {
+      "description": "Contact Arm",
+      "hsn_sac": "",
+      "quantity": 1,
+      "rate": 403.26,
+      "amount": 4660
+    },
+    {
+      "description": "3M Super Buff",
+      "hsn_sac": "",
+      "quantity": 2,
+      "rate": 52,
+      "amount": 104
+    },
+    {
+      "description": "Compound Pads DC Sylgard 184",
+      "hsn_sac": "",
+      "quantity": 2,
+      "rate": 814.38,
+      "amount": 2876
+    },
+    {
+      "description": "19.9kg Kit 3M 203 GP Masking Tape 12mm X 55m",
+      "hsn_sac": "",
+      "quantity": 1,
+      "rate": 81,
+      "amount": 8
+    }
+  ],
+  "subtotal": null,
+  "rounding": null,
+  "total": 5138,
+  "currency": "INR",
+  "status": "Paid"
+}

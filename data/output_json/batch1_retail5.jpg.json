@@ -1,0 +1,57 @@
+{
+  "invoice_id": "64661204",
+  "invoice_date": "2016-12-19",
+  "due_date": null,
+  "seller": {
+    "name": "Abbott, Martinez and Nunez",
+    "gstin": null,
+    "address": "700 Jennings Shoals Apt: 008, Woodsborough, DC 14098"
+  },
+  "buyer": {
+    "name": "Wilson PLC",
+    "gstin": null,
+    "state": null
+  },
+  "items": [
+    {
+      "description": "Ryzen Gaming Computer",
+      "hsn_sac": null,
+      "quantity": 3,
+      "rate": 752.0,
+      "amount": 2256.0
+    },
+    {
+      "description": "Dell OptiPlex 7060 SFF",
+      "hsn_sac": null,
+      "quantity": 4,
+      "rate": 202.5,
+      "amount": 810.0
+    },
+    {
+      "description": "Computer, 8th Gen Core i5, 8GB DDR4, New 240GB SSD, DVD",
+      "hsn_sac": null,
+      "quantity": 3,
+      "rate": 329.0,
+      "amount": 987.0
+    },
+    {
+      "description": "Custom Build HP Desktop",
+      "hsn_sac": null,
+      "quantity": 2,
+      "rate": 329.0,
+      "amount": 658.0
+    },
+    {
+      "description": "HP T520 Thin Client Computer",
+      "hsn_sac": null,
+      "quantity": 5,
+      "rate": 37.75,
+      "amount": 188.75
+    }
+  ],
+  "subtotal": null,
+  "rounding": null,
+  "total": 3904.03,
+  "currency": "USD",
+  "status": "Pending"
+}

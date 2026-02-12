@@ -1,0 +1,50 @@
+{
+  "invoice_id": "45241268",
+  "invoice_date": "2018-10-25",
+  "due_date": null,
+  "seller": {
+    "name": "Forbes and Franklin",
+    "gstin": null,
+    "address": "1091 Santana Prairie Apt: 987, 7719 Tyler Inlet, New Michaelmouth, MI 80850, West Robertmouth, OK 28468"
+  },
+  "buyer": {
+    "name": "Goodman-Rangel",
+    "gstin": null,
+    "state": null
+  },
+  "items": [
+    {
+      "description": "Nike Air Max 95 (GS) Athletic",
+      "hsn_sac": null,
+      "quantity": 2,
+      "rate": 89.95,
+      "amount": 179.9
+    },
+    {
+      "description": "Sneakers Platinum",
+      "hsn_sac": null,
+      "quantity": 2,
+      "rate": 10.25,
+      "amount": 20.5
+    },
+    {
+      "description": "Fila Boys Skele-Toes Bay RNR 3",
+      "hsn_sac": null,
+      "quantity": 2,
+      "rate": 2,
+      "amount": 22.55
+    },
+    {
+      "description": "Black Running Shoes 11",
+      "hsn_sac": null,
+      "quantity": 1,
+      "rate": null,
+      "amount": null
+    }
+  ],
+  "subtotal": null,
+  "rounding": null,
+  "total": 220.44,
+  "currency": "USD",
+  "status": "Pending"
+}

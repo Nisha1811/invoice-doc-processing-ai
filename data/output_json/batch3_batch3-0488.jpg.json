@@ -1,0 +1,57 @@
+{
+  "invoice_id": "760354",
+  "invoice_date": null,
+  "due_date": "2023-09-15",
+  "seller": {
+    "name": "SPEEDWAY PACKAGING MACHINERY",
+    "gstin": "",
+    "address": "10 GORMLEY INDUSTRIAL AVE,GORMLEY,LOH 1G0"
+  },
+  "buyer": {
+    "name": "brian@brianbossierdesign com",
+    "gstin": "",
+    "state": ""
+  },
+  "items": [
+    {
+      "description": "3M 256 Print. Flatback",
+      "hsn_sac": "",
+      "quantity": 10,
+      "rate": 22,
+      "amount": 220
+    },
+    {
+      "description": "3M 2A825C-48x600",
+      "hsn_sac": "",
+      "quantity": 5,
+      "rate": 26.5,
+      "amount": 1325
+    },
+    {
+      "description": "Protective",
+      "hsn_sac": "",
+      "quantity": 7,
+      "rate": 6.3,
+      "amount": 44.1
+    },
+    {
+      "description": "Loctite 545 Hydr SInt",
+      "hsn_sac": "",
+      "quantity": 50,
+      "rate": 1.68,
+      "amount": 84
+    },
+    {
+      "description": "3M Scotch-Weld",
+      "hsn_sac": "",
+      "quantity": 843,
+      "rate": 17.2,
+      "amount": 1454.44
+    }
+  ],
+  "subtotal": null,
+  "rounding": 0,
+  "total": 9587,
+  "currency": "INR",
+  "status": "Paid"
+}

@@ -1,0 +1,50 @@
+{
+  "invoice_id": "0000007",
+  "invoice_date": "2023-02-10",
+  "due_date": "2023-02-16",
+  "seller": {
+    "name": "Your Company Inc:",
+    "gstin": "",
+    "address": "1234 Company St;\nCompany Town; ST 12345"
+  },
+  "buyer": {
+    "name": "Customer Name",
+    "gstin": "",
+    "state": ""
+  },
+  "items": [
+    {
+      "description": "Legal Consultation (per hour)",
+      "hsn_sac": "S600.00",
+      "quantity": 150,
+      "rate": 6.0,
+      "amount": 900
+    },
+    {
+      "description": "Financial Auditing (per day)",
+      "hsn_sac": "S1000.00",
+      "quantity": 1,
+      "rate": 500.0,
+      "amount": 500
+    },
+    {
+      "description": "Business Strategy Session",
+      "hsn_sac": "S700.00",
+      "quantity": 1,
+      "rate": 700.0,
+      "amount": 700
+    },
+    {
+      "description": "Architectural Design Review (per session)",
+      "hsn_sac": "S900.00",
+      "quantity": 1,
+      "rate": 300.0,
+      "amount": 300
+    }
+  ],
+  "subtotal": 3200,
+  "rounding": null,
+  "total": 3360,
+  "currency": "USD",
+  "status": "Pending"
+}

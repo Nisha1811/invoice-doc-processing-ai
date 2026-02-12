@@ -1,0 +1,57 @@
+{
+  "invoice_id": "657055",
+  "invoice_date": "2023-01-27",
+  "due_date": null,
+  "seller": {
+    "name": "brian@brianbossierdesign com",
+    "gstin": null,
+    "address": ""
+  },
+  "buyer": {
+    "name": "DEMTRA ELEVATOR INTERIORS LTD_",
+    "gstin": null,
+    "state": "MIP"
+  },
+  "items": [
+    {
+      "description": "3M 465 Transfer",
+      "hsn_sac": "",
+      "quantity": 2,
+      "rate": 131,
+      "amount": 262
+    },
+    {
+      "description": "3M 4026 Mounting",
+      "hsn_sac": "",
+      "quantity": 1,
+      "rate": 31,
+      "amount": 31
+    },
+    {
+      "description": "3M 3950 Scotchcal Edge Sealer",
+      "hsn_sac": "",
+      "quantity": 1,
+      "rate": 816,
+      "amount": 816
+    },
+    {
+      "description": "3M Prem Poly Finishing Putty",
+      "hsn_sac": "",
+      "quantity": 1,
+      "rate": 22,
+      "amount": 22
+    },
+    {
+      "description": "Dynafile Detail Sander Tape",
+      "hsn_sac": "",
+      "quantity": 1,
+      "rate": 8335,
+      "amount": 8335
+    }
+  ],
+  "subtotal": null,
+  "rounding": 0,
+  "total": 8443,
+  "currency": "INR",
+  "status": "Paid"
+}

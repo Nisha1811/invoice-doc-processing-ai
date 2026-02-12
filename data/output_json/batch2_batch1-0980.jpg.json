@@ -1,0 +1,78 @@
+{
+  "invoice_id": "87844093",
+  "invoice_date": "2021-09-04",
+  "due_date": null,
+  "seller": {
+    "name": "Lozano PLC",
+    "gstin": null,
+    "address": "4396 Gonzales Mountain, Charlesfort, TN 93137"
+  },
+  "buyer": {
+    "name": "Snyder-Lane",
+    "gstin": null,
+    "state": null
+  },
+  "items": [
+    {
+      "description": "Custom Build HP Desktop",
+      "hsn_sac": null,
+      "quantity": 3.0,
+      "rate": 329.0,
+      "amount": 987.0
+    },
+    {
+      "description": "Computer 16GB,2TB SSD, Windows 10 PC WiFi",
+      "hsn_sac": null,
+      "quantity": 1.0,
+      "rate": 201.99,
+      "amount": 605.97
+    },
+    {
+      "description": "Dual Core 3.0Ghz, 8GB, 2TB, Windows 10 Pro WIFI monitor",
+      "hsn_sac": null,
+      "quantity": 1.0,
+      "rate": 129.99,
+      "amount": 142.99
+    },
+    {
+      "description": "Windows 10 Desktop Computer,780 3.OGHz,4GB,250GB,19 LCD",
+      "hsn_sac": null,
+      "quantity": 1.0,
+      "rate": 400.0,
+      "amount": 1299.0
+    },
+    {
+      "description": "SAMA RGB Gaming PC Desktop, i5 3.7GHz, Nvidia GTX 1060,16GB,Windows 10",
+      "hsn_sac": null,
+      "quantity": 1.0,
+      "rate": 1200.0,
+      "amount": 1320.0
+    },
+    {
+      "description": "HP Desktop Computer,400 G1, i3 3.4GHz,8GB,256GB SSD,19 LCD,Windows 10",
+      "hsn_sac": null,
+      "quantity": 2.0,
+      "rate": 119.95,
+      "amount": 239.9
+    },
+    {
+      "description": "Computer, Core i3 3.4GHz,8GB,500GB HD,19 LCD,Windows 10",
+      "hsn_sac": null,
+      "quantity": 1.0,
+      "rate": 139.95,
+      "amount": 699.75
+    },
+    {
+      "description": "CUSTOM BUILT AMD RYZEN THREADRIPPER GAMING COMPUTER,32 GB RAM",
+      "hsn_sac": null,
+      "quantity": 2.0,
+      "rate": 1400.0,
+      "amount": 2800.0
+    }
+  ],
+  "subtotal": null,
+  "rounding": 0,
+  "total": 7666.61,
+  "currency": "INR",
+  "status": "Pending"
+}

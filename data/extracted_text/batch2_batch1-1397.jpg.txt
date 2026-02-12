@@ -1,0 +1,77 @@
+Invoice
+no: 54011206
+Date of issue:
+01/27/2020
+Seller:
+Client:
+Sawyer-Stone
+Harris-Mejia
+548 Hudson Path Apt: 474
+41684 Sanchez Neck
+East Jackhaven, MT 23433
+New Erin, NM 63420
+Tax Id: 972-84-3225
+Tax Id: 949-78-9269
+IBAN: GBZIFWNR86157362054896
+ITEMS
+No.
+Description
+Qty
+UM
+Net price
+Net worth
+VAT [%]
+Gross
+worth
+New Nintendo Switch 32GB
+2,00
+each
+299,99
+599,98
+10%
+659,98
+Console
+AW1134
+2
+"New"
+Nintendo 3DS XL New
+3,00
+each
+124,99
+374,97
+10%
+412,47
+Black Handheld Console
+(RED-001) wl Charger & Stylus
+3
+Nintendo Switch Gaming
+4,00
+each
+300,00
+1 200,00
+10%
+1 320,00
+Console WI Neon Blue & Red
+Controllers,Carry Case,Cable
+Nintendo Gameboy Pocket
+4,00
+each
+85,00
+340,00
+10%
+374,00
+Console Clear Purple with Box
+MGB-001 Japan Tested 53
+SUMMARY
+VAT [%]
+Net worth
+VAT
+Gross worth
+10%
+2 514,95
+251,50
+2 766,45
+Total
+$ 2 514,95
+$ 251,50
+$ 2 766,45

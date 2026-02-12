@@ -1,0 +1,36 @@
+{
+  "invoice_id": "RS0002839",
+  "invoice_date": "2023-09-18",
+  "due_date": "2023-09-18",
+  "seller": {
+    "name": "PSA POLYMERS PVT. LTD",
+    "gstin": "OZAAACPO762DIZU",
+    "address": "PLOT NO. 29, G,F. RAJASTHANI UDYOG NAGAR INDUSTRIAL AREA G.T. KARNAL ROAD, DELHI-110033"
+  },
+  "buyer": {
+    "name": "K K INDUSTRIES",
+    "gstin": "OZAEJPB1479DIZS",
+    "state": ""
+  },
+  "items": [
+    {
+      "description": "ABS 920 NATURAL",
+      "hsn_sac": "39033000",
+      "quantity": 3,
+      "rate": 137.0,
+      "amount": 411000
+    },
+    {
+      "description": "MAKROLON 2407P 550115 BKISOW",
+      "hsn_sac": "39074000",
+      "quantity": 5,
+      "rate": 186.0,
+      "amount": 504000
+    }
+  ],
+  "subtotal": null,
+  "rounding": null,
+  "total": 594720,
+  "currency": "INR",
+  "status": "Pending"
+}

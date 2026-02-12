@@ -1,0 +1,50 @@
+{
+  "invoiced_id": "54011206",
+  "invoice_date": "2020-01-27",
+  "due_date": null,
+  "seller": {
+    "name": "Sawyer-Stone",
+    "gstin": null,
+    "address": "548 Hudson Path Apt: 474\n41684 Sanchez Neck\neast Jackhaven, MT 23433"
+  },
+  "buyer": {
+    "name": "Harris-Mejia",
+    "gstin": null,
+    "state": "New Erin, NM 63420"
+  },
+  "items": [
+    {
+      "description": "New Nintendo Switch 32GB",
+      "hsn_sac": "",
+      "quantity": 2,
+      "rate": 299.99,
+      "amount": 599.98
+    },
+    {
+      "description": "Nintendo 3DS XL New",
+      "hsn_sac": "",
+      "quantity": 1,
+      "rate": 124.99,
+      "amount": 374.97
+    },
+    {
+      "description": "Nintendo Switch Gaming",
+      "hsn_sac": "",
+      "quantity": 4,
+      "rate": 300.0,
+      "amount": 1200.0
+    },
+    {
+      "description": "Nintendo Gameboy Pocket",
+      "hsn_sac": "",
+      "quantity": 1,
+      "rate": 85.0,
+      "amount": 340.0
+    }
+  ],
+  "subtotal": null,
+  "rounding": null,
+  "total": 2515.95,
+  "currency": "INR",
+  "status": "Pending"
+}

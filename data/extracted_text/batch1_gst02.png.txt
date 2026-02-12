@@ -1,0 +1,50 @@
+Invoice
+Kantech Solutions Private Limited
+Invoice date
+Vijaya Traders Private Limited
+Ground Floor; Building 24
+23 & 24
+30/06/2017
+5/1, Penthouse 01, Bth
+Rich
+AMR Tech Park Internal Rd, Hongasandra
+Homes Apartment
+Richmond Road
+Due date
+Bengaluru, Karnataka 560068
+Bengaluru, Karnataka 560025
+14/07/2017
+GSTIN O4ARCPD98743125
+GSTIN O4ARCPD98743125
+Invoice number
+Description
+HSN
+Qty
+Unit price
+Tax
+Amount
+Shampoo
+34011111
+10,000
+10.00
+CGST 14%5
+SGST 149
+1,00,000.00
+Soap
+34011110
+5,000
+5.00
+CGST 95
+SGST 95
+25,000.00
+Sub-total
+{1,25,000.00
+CGST
+{16,250.00
+SGST
+{16,250.00
+Total
+{1,57,500.00
+Total in words
+Rupees One Lakh Fifty Seven Thousand Five Hundred
+Floor

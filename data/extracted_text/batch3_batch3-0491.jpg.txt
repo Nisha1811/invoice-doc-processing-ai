@@ -1,0 +1,84 @@
+Invoice
+Meld #325618
+CAE INC (CPE)
+8585, ch. de la Cote-de-Liesse
+St-Laurent,H4T 1G6
+Total: $6272
+From
+St-Laurent
+H4T 1G6
+Ticket Completed
+Invoice date
+Oct. 8, 2023
+17,2023
+Notes
+Unclogged the disposal and repaired the stove knob. Both working as
+should:
+No.
+Description
+Quantity
+Rate
+Cost
+Amount
+6040
+3129 Polymask Tape 36"x300'
+10
+S38
+S38
+S380
+6069
+Epoxy Enamel Flat Back #37038
+10
+S185
+S185
+S1850
+3M 8934 Filament Tape CLEAR
+6497
+8
+S1
+S1
+S8
+9mmx5sm
+6161
+3M 4950 VHB Acylic Foam Tape
+S158
+S158
+S158
+5540
+3M 00504 GC Hookit Disc 751U
+S48
+S48
+S336
+5652
+Dynabrade 11282 Contact Wheel
+8
+S22
+S22
+S176
+6098
+4616 Glass Cloth
+1.5x60y
+S37
+S37
+5333
+5710
+Devcon Flexane 80 Liquid
+1lb
+S43
+S43
+S344
+5810
+3M 2242 Electrical Rubber
+S4
+S4
+S28
+5763
+Permabond 2011
+20 Gram Gel
+9
+S9
+S9
+S81
+Aug:
+they
+Tape

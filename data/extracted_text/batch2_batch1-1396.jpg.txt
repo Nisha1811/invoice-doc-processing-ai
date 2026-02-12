@@ -1,0 +1,97 @@
+Invoice
+no: 17794459
+Date of issue:
+10/28/2020
+Seller:
+Client:
+Schultz-Garcia
+Melendez-Rogers
+00066 Neal Rapids Apt: 585
+987 Louis Ridges
+Rowlandborough, AR 06572
+Catherinefort, TX 09367
+Tax Id: 935-86-0401
+Tax Id: 909-77-1621
+IBAN: GBZZZFCP89354388475267
+ITEMS
+No.
+Description
+Qty
+UM
+Net price
+Net worth
+VAT [%]
+Gross
+worth
+Checkered Modern Kashkoli
+4,00
+each
+806,00
+3 224,00
+10%
+3 546,40
+Oriental Area Rug Foyer
+Hand-knotted Wool Carpet 4'x6'
+2
+Soft Sheepskin Mat Faux Fur
+1,00
+each
+8,11
+8,11
+10%
+8,92
+Rug Small Shaggy Non Slip
+Floor Carpet Light Pink
+3
+Cotton Linen Kitchen Mat
+3,00
+each
+20,52
+61,56
+10%
+67,72
+Bathroom Doormat Absorbent
+Rug Hand-woven Tassel Carpet
+Pond Scenery Fish Area Rugs
+1,00
+each
+13,73
+13,73
+10%
+15,10
+Kitchen Rug Bedroom Floor Mat
+Non-slip Carpet Decor
+5
+Indian Rectangular Beautifully
+5,00
+each
+29,99
+149,95
+10%
+164,94
+Made Chindi Rag Rug Floor
+Carpet Ethnic Mat
+6
+Yilong 9'xl2' Oversized
+3,00
+each
+7 800,00
+23 400,00
+10%
+25 740,00
+Handwoven Silk Carpet
+Luxurious Villa Area Rug
+HFOS8A
+SUMMARY
+VAT [%]
+Net worth
+VAT
+Gross worth
+10%
+26 857,35
+2 685,74
+29 543,09
+Total
+$ 26 857,35
+$ 2 685,74
+$ 29 543,09

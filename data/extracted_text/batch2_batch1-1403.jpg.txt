@@ -1,0 +1,65 @@
+Invoice
+no: 62788012
+Date of issue:
+03/12/2013
+Seller:
+Client:
+Barker-Fletcher
+Anderson, Webb and Perkins
+4689 Pamela Court Suite 384
+4124 Ray Via
+Courtneychester, UT 24853
+South Elizabeth, HI 42034
+Tax Id: 977-94-1841
+Tax Id: 999-97-8734
+IBAN: GB44TFDA45632987322948
+ITEMS
+No.
+Description
+Qty
+UM
+Net price
+Net worth
+VAT [%]
+Gross
+worth
+VINTAGE ANTIQUE BRASS
+2,00
+each
+60,00
+120,00
+10%
+132,00
+TABLE TOP WINE BOTTLE
+OPENER /WOOD HANDLE
+2
+Wall Mounted Upside Down
+5,00
+each
+14,98
+74,90
+10%
+82,39
+Wine Bottle Rack Goblet Glass
+Holder Storage Organizer
+3
+Wine spoon
+1,00
+each
+5,00
+5,00
+10%
+5,50
+SUMMARY
+VAT [%]
+Net worth
+VAT
+Gross worth
+10%
+199,90
+19,99
+219,89
+Total
+$ 199,90
+$ 19,99
+$ 219,89

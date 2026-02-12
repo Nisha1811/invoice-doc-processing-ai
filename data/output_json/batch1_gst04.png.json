@@ -1,0 +1,78 @@
+{
+  "invoice_id": null,
+  "invoice_date": "2025-01-10",
+  "due_date": null,
+  "seller": {
+    "name": "SUNRISE ENTERPRISE",
+    "gstin": "O7BGUPD3647XXXX",
+    "address": "#S-50,3rd PTC Building; L.T. Estate, Delhi-1358XX"
+  },
+  "buyer": {
+    "name": "Rajiv Gupta",
+    "gstin": "HVBADAXX456",
+    "state": "Delhi"
+  },
+  "items": [
+    {
+      "description": "Best Ball Pen",
+      "hsn_sac": null,
+      "quantity": 2,
+      "rate": 10.0,
+      "amount": 22.4
+    },
+    {
+      "description": "Executive",
+      "hsn_sac": null,
+      "quantity": 8,
+      "rate": 590.0,
+      "amount": 5411.2
+    },
+    {
+      "description": "Leather Portfolio Folder",
+      "hsn_sac": null,
+      "quantity": 2,
+      "rate": 630.0,
+      "amount": 1411.2
+    },
+    {
+      "description": "Wireless Mouse",
+      "hsn_sac": null,
+      "quantity": 4,
+      "rate": 520.0,
+      "amount": 5522.4
+    },
+    {
+      "description": "A4 Document File",
+      "hsn_sac": null,
+      "quantity": 5,
+      "rate": 420.0,
+      "amount": 2352.0
+    },
+    {
+      "description": "Power Bank 1000OmAh",
+      "hsn_sac": null,
+      "quantity": 1,
+      "rate": 570.0,
+      "amount": 5745.6
+    },
+    {
+      "description": "USB Flash Drivve",
+      "hsn_sac": null,
+      "quantity": 12,
+      "rate": 999.0,
+      "amount": 14148.84
+    },
+    {
+      "description": "Bluetooth Keyboard",
+      "hsn_sac": null,
+      "quantity": 4,
+      "rate": 750.0,
+      "amount": 3540.0
+    }
+  ],
+  "subtotal": 38298,
+  "rounding": 0.16,
+  "total": 38026,
+  "currency": "INR",
+  "status": "Pending"
+}

@@ -1,0 +1,43 @@
+{
+  "invoice_id": "24119502",
+  "invoice_date": "2019-07-14",
+  "due_date": null,
+  "seller": {
+    "name": "Harrison-Pierce",
+    "gstin": "",
+    "address": "6524 David Squares Apt: 694\n57631 Seth Crescent\nWest Scott, IL 54611"
+  },
+  "buyer": {
+    "name": "Reeves-Holder",
+    "gstin": null,
+    "state": ""
+  },
+  "items": [
+    {
+      "description": "QcoQce Wine Bottle Opener",
+      "hsn_sac": "",
+      "quantity": 5,
+      "rate": 30.0,
+      "amount": 150.0
+    },
+    {
+      "description": "NIB Set Of 4 Riedel Wine Glasses, Viognier Chardonnay 448/5",
+      "hsn_sac": "",
+      "quantity": 3,
+      "rate": 24.99,
+      "amount": 74.97
+    },
+    {
+      "description": "Waring Pro WOSOB Cordless Wine Opener Black Brushed Stainless w Charger",
+      "hsn_sac": "",
+      "quantity": 1,
+      "rate": 14.99,
+      "amount": 14.99
+    }
+  ],
+  "subtotal": null,
+  "rounding": 0,
+  "total": 329.91,
+  "currency": "INR",
+  "status": "Pending"
+}

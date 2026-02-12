@@ -1,0 +1,41 @@
+MVV Oikf
+DARK MATTER SERIES 2
+124 The East Mall
+TORONTO
+Flora Landscape Management
+Invoice
+Bill To:
+DARK MATTER SERIES 2
+Invoice number:
+PO-571108
+ATTN: ROBERT STEELE
+Date:
+Oct. 18,2023
+TORONTO
+Term:
+NET 7
+M8z 5V5
+due_date:
+Nov. 2, 2023
+Description
+Amount
+3M 30073 SM Edge Seal. Comp.
+S6
+3M Mini Cup Film Insert
+S18
+3M 16098 PPS Mini Lid
+Liner
+S67
+3M 6910 Cloth Gaffer's Tape
+S30
+Subtotal
+S2765
+TAX 0%
+S0.00
+Total
+S2765
+Paid
+S1410
+Paid
+Balance Due
+SO.00

@@ -1,0 +1,49 @@
+Invoice # 472312
+Email: brian@brianbossierdesign com
+Call: +1-623-777-9044
+Fax: +012340-908-890
+Client Information
+CONSTRUCTION CONTROL INC.
+Address: 70 Haist Avenue, WOODBRIDGE,LAL 5V4
+Call: +1-908-567-0987
+Email: info@clientdomain.com
+Payment Details
+Bill Amount: $6890
+Bill Date: July 28, 2023
+Payment Status: Paid
+Delivery Date: July 28,2023
+Purchase Date: Sept: 10, 2023
+ITEM
+Quantity
+Unit Price
+Sub Total
+Dynabrade 15026
+3
+S42
+S126
+Contact Arm
+Bynabrade
+M
+40326
+10
+S466
+S4660
+3M Super Buff
+2
+S26
+$52
+Compound Pads
+DC Sylgard 184
+2
+81438
+S2876
+19.9kg Kit
+3M 203 GP
+Masking
+8
+81
+S8
+Tape 12mm X 55m
+Total Amount:$5138
+Tax: $ 90 (10% on bill)
+Bill Amount: $6890

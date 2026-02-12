@@ -1,0 +1,64 @@
+{
+  "invoice_id": "886417",
+  "invoice_date": null,
+  "due_date": null,
+  "seller": {
+    "name": "Brian Bossier Design",
+    "gstin": null,
+    "address": "2 St. Clair Ave East, TORONTO, M4T 2V4"
+  },
+  "buyer": {
+    "name": "ACRO INDUSTRIES",
+    "gstin": null,
+    "state": ""
+  },
+  "items": [
+    {
+      "description": "Akzo 463-12-8 Epoxy",
+      "hsn_sac": "S203",
+      "quantity": 2,
+      "rate": 524,
+      "amount": 1048
+    },
+    {
+      "description": "Primer",
+      "hsn_sac": null,
+      "quantity": 1,
+      "rate": null,
+      "amount": null
+    },
+    {
+      "description": "Epoxy Patch",
+      "hsn_sac": null,
+      "quantity": 3,
+      "rate": 45,
+      "amount": 135
+    },
+    {
+      "description": "3M Paper Masking",
+      "hsn_sac": "S83",
+      "quantity": 3,
+      "rate": 249,
+      "amount": 747
+    },
+    {
+      "description": "Log",
+      "hsn_sac": null,
+      "quantity": 1,
+      "rate": null,
+      "amount": null
+    },
+    {
+      "description": "3M 48 Thread Sealant",
+      "hsn_sac": "S6",
+      "quantity": 5,
+      "rate": 30,
+      "amount": 150
+    }
+  ],
+  "subtotal": 9421,
+  "rounding": null,
+  "total": 9567,
+  "currency": "INR",
+  "status": "Paid"
+}

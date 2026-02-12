@@ -1,0 +1,74 @@
+Invoice
+no: 98418938
+Date of issue:
+08/31/2018
+Seller:
+Client:
+Hill-Jones
+Johnson, Anderson and Hartman
+179
+Locks Apt: 950
+153 Perkins Port
+Jeffreybury, NV 98305
+South Zachary, WV 63213
+Tax Id: 919-92-4085
+Tax Id: 921-85-2525
+IBAN: GB94KPNI21408117271694
+ITEMS
+No.
+Description
+Qty
+UM
+Net price
+Net worth
+VAT [%]
+Gross
+worth
+Nintendo Disk system Console
+5,00
+each
+42,00
+210,00
+10%
+231,00
+RAM Adapter
+New Belt
+Working
+TESTED
+2
+Sega V Saturn Victor Console
+1,00
+each
+119,99
+119,99
+10%
+131,99
+RG-JX1
+Tested Working
+Japan
+3
+Gold PlayStation 4 Slim Limited
+2,00
+each
+420,00
+840,00
+10%
+924,00
+Edition 1TB Console with
+Original Box
++ Bundle
+SUMMARY
+VAT [%]
+Net worth
+VAT
+Gross worth
+10%
+1 169,99
+117,00
+1 286,99
+Total
+$ 1 169,99
+$ 117,00
+$ 1 286,99
+Amy
+Gray

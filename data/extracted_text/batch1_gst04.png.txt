@@ -1,0 +1,160 @@
+Tax Invoice
+Original /Duplicate Bill
+GSTIN
+O7BGUPD3647XXXX
+SUNRISE ENTERPRISE
+General Store -Delhi-181005
+#S-50, 3rd Cross PTC Building, I.T. Estate, New Delhi-1358XX
+Contact No:
++91-985689XXX9,+91- 98458XXX38
+Bill To
+#Inv. No:
+Inv-5
+Name
+Rajiv Gupta
+Inv. Date
+10-01-25
+Address
+#S-50,3rd PTC Building; L.T. Estate, Delhi-1358XX
+Payment Mode
+UPI
+Reverse Charge
+YES
+State
+Delhi
+07
+GSTIN
+HVBADAXX456
+Buyer's Order No
+B4589
+Shipp To
+Supplier's Ref:
+S145
+Name
+Rajiv Gupta
+Vehicle Number
+V1456
+Address
+#S-50,3rd PTC Building; L.T. Estate, Delhi-1358XX
+Delivery Date
+Transport Details
+State
+Delhi
+07
+GSTIN :
+HVBADAXX456
+Terms Of Delivery
+GST
+Sr
+Goods & Service Discription
+HSN
+Quantity
+Rate
+Taxable
+Total
+%
+Amt.
+Best Ball Pen
+1495
+2 Nos
+10.00
+20.00
+12%
+2.40
+22.40
+Executive
+1256
+8 Box
+590.00
+4720.00
+12%
+566.40
+5,286.40
+Leather Portfolio Folder
+1258
+2 Box
+630.00
+1260.00
+12%
+151.20
+1,411.20
+Wireless Mouse
+4589
+Nos
+520.00
+4680.00
+18%
+842.40
+5,522.40
+5
+A4 Document File
+4587
+5 Pkt
+420.00
+2100.00
+129
+252.00
+2,352.00
+Power Bank 1000OmAh
+1248
+Nos
+570.00
+5130.00
+12%
+615.60
+5,745.60
+USB Flash Drivve
+1256
+12 Pkt
+999.00
+11988.00
+18%
+2157.84
+14,145.84
+Bluetooth Keyboard
+2536
+4 Box
+750.00
+3000.00
+18%
+540.00
+3,540.00
+Sub-Total:
+51
+32898
+5127.84
+38025.84
+Our Bank Details
+SUMMERY
+AMOUNT
+Bank Name
+STATE BANK OF INDIA
+CGST Amt:
+2563.92
+Branch :
+Delhi
+SGST Amt :
+2563.92
+Account No :
+20412XXXXO5
+IGST Amt :
+IFSC Cocde
+SBINOO3XXXX
+Freight Packing Charges
+UPI ID
+yourid@upi
+Round off :
+0.16
+Invoice Total in Word
+Total Amount-
+38026.00
+Rupees ThirtyEight Thousand TwentySix Only
+Declaration
+For; SUNRISE ENTERPRISE
+1. Subject to Mehsana jurisdiction
+2. Terms & conditions are subject to our trade policy
+3. Our risk & responsibility ceases after the delivery of goods
+E: & O.E
+Authorised Signatory
+Thank You For Business With USI
+Diary

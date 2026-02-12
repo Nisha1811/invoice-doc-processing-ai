@@ -1,0 +1,36 @@
+{
+  "invoice_id": "25AWACFV00000985",
+  "invoice_date": "2025-09-14",
+  "due_date": "",
+  "seller": {
+    "name": "ETERNAL LIMITED (FORMERLY KNOWN AS ZOMATO LIMITED)",
+    "gstin": "08AADCD4946L1ZA",
+    "address": "801,802 - 8th Floor Horizon Tower JLN Marg, Jaipur, Rajasthan 302018"
+  },
+  "buyer": {
+    "name": "Nisha",
+    "gstin": "",
+    "state": "Rajasthan(8)"
+  },
+  "items": [
+    {
+      "description": "Cold Coffee With Ice Cream",
+      "hsn_sac": "996331",
+      "quantity": 1,
+      "rate": 109.52,
+      "amount": 109.52
+    },
+    {
+      "description": "Cheese Grill Sandwich",
+      "hsn_sac": "",
+      "quantity": 1,
+      "rate": 125,
+      "amount": 125
+    }
+  ],
+  "subtotal": 234.52,
+  "rounding": 0,
+  "total": 186.566,
+  "currency": "INR",
+  "status": "Pending"
+}

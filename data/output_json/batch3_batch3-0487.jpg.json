@@ -1,0 +1,57 @@
+{
+  "invoice_id": "153635",
+  "invoice_date": null,
+  "due_date": "2023-08-24T00:00:00.000Z",
+  "seller": {
+    "name": "Abrasive Technology Inc",
+    "gstin": "",
+    "address": "8400 Green Meadows Drive, Lewis Center, 43035"
+  },
+  "buyer": {
+    "name": "brian@brianbossierdesign.com (Brian Bossier Design)",
+    "gstin": "",
+    "state": ""
+  },
+  "items": [
+    {
+      "description": "3M 25A88C Protective Tape 24\"",
+      "hsn_sac": "",
+      "quantity": 2,
+      "rate": 178,
+      "amount": 356
+    },
+    {
+      "description": "Nozzle 300-461 Large for 200ml",
+      "hsn_sac": "",
+      "quantity": 10,
+      "rate": 10,
+      "amount": 100
+    },
+    {
+      "description": "3M 2510 Black Sealer Tape",
+      "hsn_sac": "",
+      "quantity": null,
+      "rate": 217,
+      "amount": 217
+    },
+    {
+      "description": "#174 DIC Carpet Tape",
+      "hsn_sac": "",
+      "quantity": 813,
+      "rate": 8117,
+      "amount": 8159.19
+    },
+    {
+      "description": "Loctite 638 Retain Compound",
+      "hsn_sac": "",
+      "quantity": null,
+      "rate": 952,
+      "amount": 0
+    }
+  ],
+  "subtotal": 8633,
+  "rounding": 90,
+  "total": 8633,
+  "currency": "USD",
+  "status": "Paid"
+}

@@ -1,0 +1,50 @@
+{
+  "invoic_id": "PO-571108",
+  "invoice_date": "2023-10-18",
+  "due_date": "2023-11-02",
+  "seller": {
+    "name": "DARK MATTER SERIES 2",
+    "gstin": "",
+    "address": "124 The East Mall, TORONTO, M8z 5V5"
+  },
+  "buyer": {
+    "name": "Flora Landscape Management",
+    "gstin": "",
+    "state": ""
+  },
+  "items": [
+    {
+      "description": "3M 30073 SM Edge Seal. Comp.",
+      "hsn_sac": "S6",
+      "quantity": null,
+      "rate": null,
+      "amount": 0
+    },
+    {
+      "description": "3M Mini Cup Film Insert",
+      "hsn_sac": "S18",
+      "quantity": null,
+      "rate": null,
+      "amount": 0
+    },
+    {
+      "description": "3M 16098 PPS Mini Lid Liner",
+      "hsn_sac": "S67",
+      "quantity": null,
+      "rate": null,
+      "amount": 0
+    },
+    {
+      "description": "3M 6910 Cloth Gaffer's Tape",
+      "hsn_sac": "S30",
+      "quantity": null,
+      "rate": null,
+      "amount": 0
+    }
+  ],
+  "subtotal": 2765,
+  "rounding": 0,
+  "total": 2765,
+  "currency": "INR",
+  "status": "Paid"
+}

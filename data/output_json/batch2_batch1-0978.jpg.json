@@ -1,0 +1,78 @@
+{
+  "invoice_id": "59482422",
+  "invoice_date": "2016-02-22",
+  "due_date": null,
+  "seller": {
+    "name": "Davis, Miller and Mcfarland",
+    "gstin": "962-83-8261",
+    "address": "64814 Griffin Corners Apt: 910\n3052 Mark Spur Apt:\n334 South Jaymouth, MO 07341\nNew Alan, OH 75150"
+  },
+  "buyer": {
+    "name": "Avila-Espinoza",
+    "gstin": "929-85-7651",
+    "state": null
+  },
+  "items": [
+    {
+      "description": "Plush Carpet for Living Room",
+      "hsn_sac": null,
+      "quantity": 3,
+      "rate": 20.36,
+      "amount": 61.08
+    },
+    {
+      "description": "Fluffy Rug Thick Bed Room",
+      "hsn_sac": null,
+      "quantity": 2,
+      "rate": 11.63,
+      "amount": 23.26
+    },
+    {
+      "description": "3D Printed Mat Vortex Illusion",
+      "hsn_sac": null,
+      "quantity": 2,
+      "rate": 2.0,
+      "amount": 25.59
+    },
+    {
+      "description": "Living room Rug Carpet Floors",
+      "hsn_sac": null,
+      "quantity": 3,
+      "rate": 4.0,
+      "amount": 808.59
+    },
+    {
+      "description": "Doors Round Mat",
+      "hsn_sac": null,
+      "quantity": 1,
+      "rate": 183.77,
+      "amount": 183.77
+    },
+    {
+      "description": "Modern Tribal Geometric 4X6",
+      "hsn_sac": null,
+      "quantity": 4,
+      "rate": 2.0,
+      "amount": 29.95
+    },
+    {
+      "description": "Indo Gabbeh Wool & Bamboo",
+      "hsn_sac": null,
+      "quantity": 1,
+      "rate": 29.95,
+      "amount": 29.95
+    },
+    {
+      "description": "Rug Fluffy Area Rug Floor",
+      "hsn_sac": null,
+      "quantity": 1,
+      "rate": 32.95,
+      "amount": 32.95
+    }
+  ],
+  "subtotal": null,
+  "rounding": 0,
+  "total": 934.31,
+  "currency": "INR",
+  "status": "Pending"
+}

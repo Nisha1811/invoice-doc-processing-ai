@@ -1,0 +1,92 @@
+{
+  "invoice_id": null,
+  "invoice_date": "2021-12-16",
+  "due_date": "2022-01-31",
+  "seller": {
+    "name": "Bright Traders",
+    "gstin": "22-AAAAAOOOOA-1-2-5",
+    "address": "123, ABC Building, DEF Street; GHI, Mumbai"
+  },
+  "buyer": {
+    "name": "Asphalt Computers",
+    "gstin": "22-BBBBB12344-1-2-6",
+    "state": "Mumbai"
+  },
+  "items": [
+    {
+      "description": "Dell Inspiron 1050",
+      "hsn_sac": "84713010",
+      "quantity": 59,
+      "rate": 50000,
+      "amount": 59000
+    },
+    {
+      "description": "Lenovo 5125-",
+      "hsn_sac": "84713010",
+      "quantity": 58,
+      "rate": 28000,
+      "amount": 58080
+    },
+    {
+      "description": "Logitech Mouse Wireless",
+      "hsn_sac": "847330",
+      "quantity": 2.832,
+      "rate": 2400,
+      "amount": 2832
+    },
+    {
+      "description": "Logitech Keyboard",
+      "hsn_sac": "847330",
+      "quantity": 75,
+      "rate": 25000,
+      "amount": 75900
+    },
+    {
+      "description": "Zebronics Keyboard Wireless",
+      "hsn_sac": "847330",
+      "quantity": 5.428,
+      "rate": 5600,
+      "amount": 5608
+    },
+    {
+      "description": "Logitech Mouse",
+      "hsn_sac": "847330",
+      "quantity": 1.18,
+      "rate": 1000,
+      "amount": 1180
+    },
+    {
+      "description": "Zebronics Keyboard Wireless",
+      "hsn_sac": "847330",
+      "quantity": 6.608,
+      "rate": 5600,
+      "amount": 6608
+    },
+    {
+      "description": "Dell Monitor 5684",
+      "hsn_sac": "84733099",
+      "quantity": 18.88,
+      "rate": 16000,
+      "amount": 18880
+    },
+    {
+      "description": "Zebronics Mouse",
+      "hsn_sac": "847330",
+      "quantity": 4.248,
+      "rate": 3600,
+      "amount": 4248
+    },
+    {
+      "description": "Mouse Pad",
+      "hsn_sac": "847330",
+      "quantity": 236,
+      "rate": 200,
+      "amount": 236
+    }
+  ],
+  "subtotal": null,
+  "rounding": null,
+  "total": 170392,
+  "currency": "INR",
+  "status": "Pending"
+}

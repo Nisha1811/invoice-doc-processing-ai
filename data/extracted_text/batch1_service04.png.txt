@@ -1,0 +1,62 @@
+(Original)
+INVOICE
+Star Design Pvt Ltd
+Invoice #
+148, Park Avenue
+Po: #
+New York 07008
+USA
+Date
+Apr 25,2025
+Phone: +1 212 444 4567
+star123@gmail.com
+Due Date
+May 2, 2025
+Total
+S950.00
+We accept payment by
+Zelle
+cash Aepe
+AMERICAN
+VISA
+EXPRESS
+Invoice To:
+Jack Brown
+Business Phone: +1 212 312 4667
+324, Hollow Road
+New York 07008
+#
+Services
+Quantity
+Rate
+Discount
+Amount
+Logo Design
+S50.00
+S0.00
+S50.00
+2
+Website Design
+S900.00
+S0.00
+S900.00
+Terms & Conditions
+Sub Total
+S950.00
+The payment must be made by May 2, 2025.
+Total
+S950.00
+Payments are acceptable
+the mentioned payment methods:
+Amount Due
+S950.00
+Notes
+Total in Words
+Thank you for your business 
+Nine Hundred
+Dollars
+Created by
+mooninvoice
+ca5y invoicing
+using
+Fifty

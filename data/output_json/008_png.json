@@ -1,0 +1,36 @@
+{
+  "invoice_id": "357712",
+  "invoice_date": "1997-01-03",
+  "due_date": null,
+  "seller": {
+    "name": "Johnson Group",
+    "gstin": "AQ20874224195",
+    "address": "529 Dougherty Roads Suite 736, Greenton, PW 51132"
+  },
+  "buyer": {
+    "name": "Mary Armstrong",
+    "gstin": null,
+    "state": "SD"
+  },
+  "items": [
+    {
+      "description": "engage e-business partnerships",
+      "hsn_sac": null,
+      "quantity": 3.67,
+      "rate": 90.26,
+      "amount": 380.08
+    },
+    {
+      "description": "deliver killer infrastructures",
+      "hsn_sac": null,
+      "quantity": 9.77,
+      "rate": 33.97,
+      "amount": 115.2
+    }
+  ],
+  "subtotal": 137.89,
+  "rounding": null,
+  "total": 441.16,
+  "currency": "INR",
+  "status": "Pending"
+}

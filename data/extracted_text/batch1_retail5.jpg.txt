@@ -1,0 +1,78 @@
+Invoice
+no: 64661204
+Date of issue:
+12/19/2016
+Seller:
+Client:
+Abbott, Martinez and Nunez
+Wilson PLC
+700 Jennings Shoals Apt: 008
+200 Gregory Junctions
+Woodsborough, DC 14098
+Jamesmouth, NV 63642
+Tax Id: 911-78-8806
+Tax Id: 917-70-4830
+IBAN: GB6OAMAZ11977251874745
+ITEMS
+No.
+Description
+Qty
+UM
+Net price
+Net worth
+VAT [%]
+Gross
+worth
+1.
+Ryzen Gaming Computer
+3,00
+each
+752,00
+2 256,00
+10%
+2 481,60
+2
+Dell OptiPlex 7060 SFF
+4,00
+each
+202,50
+810,00
+10%
+891,00
+Computer, 8th Gen Core i5, 8GB
+DDR4, New 240GB SSD, DVD
+3
+Custom Build HP Desktop
+2,00
+each
+329,00
+658,00
+10%
+723,80
+Computer 16GB
+2TB
+SSD
+Windows 10 Windows
+PC WiFi
+HP T520 Thin Client Computer
+5,00
+each
+37,75
+188,75
+10%
+207,63
+AMD GX-212JC 1.2GHz 4GB RAM
+TESTED !!READ BELOWW!
+SUMMARY
+VAT [%]
+Net worth
+VAT
+Gross worth
+10%
+3 912,75
+391,28
+4 304,03
+Total
+$ 3 912,75
+$ 391,28
+$ 4 304,03

@@ -1,0 +1,46 @@
+Invoice
+no: 81133446
+Date of issue:
+10/05/2018
+Seller:
+Client:
+Price and Sons
+Espinoza-Doyle
+357 Robert Route Apt: 144
+506 Miguel Circles Suite 510
+Dawnborough, Hl 76752
+East Kelseytown, MD 93597
+Tax Id: 909-76-1142
+Tax Id: 993-88-5855
+IBAN: GB73RAQT65882177253646
+ITEMS
+No.
+Description
+Qty
+UM
+Net price
+Net worth
+VAT [%]
+Gross
+worth
+Under Armour black boys
+3,00
+each
+17,00
+51,00
+10%
+56,10
+athletic shoes Ty
+SUMMARY
+VAT [%]
+Net worth
+VAT
+Gross worth
+10%
+51,00
+5,10
+56,10
+Total
+$ 51,00
+$ 5,10
+$ 56,10

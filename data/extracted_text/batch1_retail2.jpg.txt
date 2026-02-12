@@ -1,0 +1,41 @@
+MVV Oikf
+Bombardier Aerospace Plant
+1800, boul Marcel-Laurin
+Montreal
+Flora Landscape Management
+Invoice
+Bill To:
+Bombardier Aerospace Plant 1
+Invoice number:
+PO-213650
+Date:
+Oct.
+1
+2023
+Montreal
+Term:
+NET 7
+H4R 1K2
+due_date:
+Nov. 29,2023
+Description
+Amount
+Devcon Manual Gun 10:1
+S120
+3M 203 GP Masking Tape 48mmx5sm
+8159
+Araldite #2013 BIA 50ml DISYNG
+S6
+3M Trizact 268XA 5" x NH A5
+S53
+Subtotal
+S4711
+TAX 0%
+S0.00
+Total
+S4711
+Paid
+S3961
+Paid
+Balance Due
+SO.00

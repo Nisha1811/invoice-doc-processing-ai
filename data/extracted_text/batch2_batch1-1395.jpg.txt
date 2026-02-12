@@ -1,0 +1,108 @@
+Invoice
+no: 33907816
+Date of issue:
+02/11/2013
+Seller:
+Client:
+Clark, Wolfe and Kelly
+Bryant LLC
+41239 Chad Hollow Apt: 721
+2438 Thomas Coves Suite 785
+Port Kathleen, NH 07493
+Jamesburgh, MA 35154
+Tax Id: 958-92-7386
+Tax Id: 999-81-5572
+IBAN: GB49FGMO23335432500964
+ITEMS
+No.
+Description
+Qty
+UM
+Net price
+Net worth
+VAT [%]
+Gross
+worth
+12" Marble Coffee Table
+3,00
+each
+264,27
+792,81
+10%
+872,09
+Multi Stone Peacock & Floral
+Inlay Home Decors W364
+2
+4'x2
+Marble Black Center Top
+2,00
+each
+3 288,00
+6 576,00
+10%
+7 233,60
+Table Mosaic Gemstone Patio
+Art Black Friday Gift
+3
+30 Inches Marble Island Table
+2,00
+each
+1 199,25
+2 398,50
+10%
+2 638,35
+Elephant Design Coffee
+Table with Multi Stones
+36 Inches Marble Dinning Table
+1,00
+each
+1 451,25
+1 451,25
+10%
+1 596,37
+Top Hand Inlaid Office Table
+with Multi Gemstones
+5
+48 Inch Marble Dinning Table
+2,00
+each
+3 400,00
+6 800,00
+10%
+7 480,00
+Lapis Lazuli Stone Hall Table
+with Geometrical Art
+6
+Fur Giant Removable Washable
+5,00
+each
+159,99
+799,95
+10%
+879,95
+Bean Bag Bed Cover Indoor
+Furniture Lazy Sofa Chair
+25 Inches Black Marble Center
+4,00
+each
+731,25
+2 925,00
+10%
+3 217,50
+Table Top with Multi Stones
+Coffee Table for Home
+SUMMARY
+VAT [%]
+Net worth
+VAT
+Gross worth
+10%
+21 743,51
+2 174,35
+23 917,86
+Total
+$ 21 743,51
+$ 2 174,35
+$ 23 917,86
+Top
+Top

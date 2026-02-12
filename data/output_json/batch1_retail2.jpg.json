@@ -1,0 +1,50 @@
+{
+  "invoive_id": "",
+  "invoice_date": "2023-10-01",
+  "due_date": "2023-11-29",
+  "seller": {
+    "name": "Bombardier Aerospace Plant 1",
+    "gstin": "",
+    "address": ""
+  },
+  "buyer": {
+    "name": "Flora Landscape Management",
+    "gstin": "",
+    "state": ""
+  },
+  "items": [
+    {
+      "description": "Devcon Manual Gun 10:1",
+      "hsn_sac": "S120",
+      "quantity": null,
+      "rate": null,
+      "amount": null
+    },
+    {
+      "description": "3M 203 GP Masking Tape 48mmx5sm",
+      "hsn_sac": "8159",
+      "quantity": null,
+      "rate": null,
+      "amount": null
+    },
+    {
+      "description": "Araldite #2013 BIA 50ml DISYNG",
+      "hsn_sac": "S6",
+      "quantity": null,
+      "rate": null,
+      "amount": null
+    },
+    {
+      "description": "3M Trizact 268XA 5\" x NH A5",
+      "hsn_sac": "S53",
+      "quantity": null,
+      "rate": null,
+      "amount": null
+    }
+  ],
+  "subtotal": 4711,
+  "rounding": 0,
+  "total": 4711,
+  "currency": "INR",
+  "status": "Paid"
+}

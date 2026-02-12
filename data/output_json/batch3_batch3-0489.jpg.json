@@ -1,0 +1,57 @@
+{
+  "invoice_id": "525648",
+  "invoice_date": "2023-09-23",
+  "due_date": null,
+  "seller": {
+    "name": "Bombardier Produits Recreatifs Inc.",
+    "gstin": "",
+    "address": "Design Innovation, Valcourt, JOE 2LO"
+  },
+  "buyer": {
+    "name": "Brian Bossier Design",
+    "gstin": "",
+    "state": ""
+  },
+  "items": [
+    {
+      "description": "3M 203 GP Masking",
+      "hsn_sac": "",
+      "quantity": 10,
+      "rate": 159,
+      "amount": 1590
+    },
+    {
+      "description": "Tape 48mmx5sm",
+      "hsn_sac": "",
+      "quantity": 1,
+      "rate": 99,
+      "amount": 300
+    },
+    {
+      "description": "Filter N95",
+      "hsn_sac": "",
+      "quantity": 1,
+      "rate": 60,
+      "amount": 0
+    },
+    {
+      "description": "DC 734 Self-Level: White 9Oml",
+      "hsn_sac": "",
+      "quantity": 10,
+      "rate": 811,
+      "amount": 8110
+    },
+    {
+      "description": "3M 681 Transparent Film Tape",
+      "hsn_sac": "",
+      "quantity": 1,
+      "rate": 812,
+      "amount": 0
+    }
+  ],
+  "subtotal": null,
+  "rounding": null,
+  "total": 4338,
+  "currency": "INR",
+  "status": "Paid"
+}

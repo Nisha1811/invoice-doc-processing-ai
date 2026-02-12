@@ -1,0 +1,29 @@
+{
+  "invoice_id": "389879",
+  "invoice_date": "1995-05-16",
+  "due_date": null,
+  "seller": {
+    "name": "Warner-Smith",
+    "gstin": "Cl20498143693",
+    "address": "351 Brown Stream, New John, KY 90163"
+  },
+  "buyer": {
+    "name": "Bradford, Stone and Johnson",
+    "gstin": null,
+    "state": "Antigua and Barbuda"
+  },
+  "items": [
+    {
+      "description": "grow user-centric applications",
+      "hsn_sac": null,
+      "quantity": 4.32,
+      "rate": 64.5,
+      "amount": 710.94
+    }
+  ],
+  "subtotal": 175.89,
+  "rounding": 0,
+  "total": 381.44,
+  "currency": "EUR",
+  "status": "Pending"
+}

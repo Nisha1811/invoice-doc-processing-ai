@@ -1,0 +1,66 @@
+Invoice
+no: 69649998
+Date of issue:
+04/11/2017
+Seller:
+Client:
+Palmer, Jordan and Shannon
+Jackson, Gomez and Dillon
+933 Anthony Field
+Unit 4133 Box 8004
+Katherinefort; ND 16936
+DPO AP 12340
+Tax Id: 946-97-8382
+Tax Id: 946-87-0029
+IBAN: GB61SYVT33332951155976
+ITEMS
+No.
+Description
+Qty
+UM
+Net price
+Net worth
+VAT [%]
+Gross
+worth
+1.
+balmain dress 36
+5,00
+each
+1 550,00
+7 750,00
+10%
+8 525,00
+2
+SCOTT McCINTOCK SIZE 12
+3,00
+each
+25,00
+75,00
+10%
+82,50
+BLACK PARTY DRESS WITH
+SPARKLIND TOP
+3
+Jams World Hawaiian
+Dress
+1,00
+each
+65,00
+65,00
+10%
+71,50
+Rayon SZ.L
+SUMMARY
+VAT [%]
+Net worth
+VAT
+Gross worth
+10%
+7 890,00
+789,00
+8 679,00
+Total
+$ 7 890,00
+$ 789,00
+$ 8 679,00

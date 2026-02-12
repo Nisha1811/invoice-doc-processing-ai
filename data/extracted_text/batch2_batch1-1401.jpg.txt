@@ -1,0 +1,47 @@
+Invoice
+no: 94695871
+Date of issue:
+09/05/2020
+Seller:
+Client:
+Matthews-Bailey
+Mccarty-Carroll
+813 Larson Course
+395 Alexander Prairie Suite 586
+North Rebecca, MS 06595
+Thompsonside, OK 01563
+Tax Id: 956-75-1374
+Tax Id: 927-95-2838
+IBAN: GBSZXZMH33906981135485
+ITEMS
+No.
+Description
+Qty
+UM
+Net price
+Net worth
+VAT [%]
+Gross
+worth
+Blue Shiny Stone Floral Art
+1,00
+each
+3 960,00
+3 960,00
+10%
+4 356,00
+Dinning Table Top Marble
+Kitchen Table Top 48 Inches
+SUMMARY
+VAT [%]
+Net worth
+VAT
+Gross worth
+10%
+3 960,00
+396,00
+4 356,00
+Total
+$ 3 960,00
+$ 396,00
+$ 4 356,00

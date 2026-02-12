@@ -1,0 +1,103 @@
+GSTIN
+OZAAACPO762DIZU
+Original
+TAX INVOICE
+PSA POLYMERS PVT. LTD
+PLOT NO. 29, G,F. RAJASTHANI UDYOG NAGAR
+INDUSTRIAL AREA G.T. KARNAL ROAD,DELHI-110033
+CIN
+U74899DL1992PTC047723
+PAN
+AAACPO762D
+Tel
+011-41036018,47076018   email : gopal@psapolymers com
+Invoice No_
+RS0002839
+GRIRR No:
+Date of Invoice
+18-09-2023
+Transport
+Place of Supply
+Delhi (07)
+Vehicle No:
+DLOILAE2870
+DUE DATE
+18-09-2023
+Order No:
+E-WAY BILL
+781367457121
+ACK NO
+172313473151709
+ACK DATE
+18-09-2023
+IRN NO
+4125bf378dd17ad6516152dbd06cd128c14dc779f08fb2c9986aa12d552cdaa2
+Billed to
+Shipped to
+K K INDUSTRIES
+K K INDUSTRIES
+A-39.ZND FLOOR & GROUND FLOOR
+A-39.2ND FLOOR & GROUND FLOOR
+INDUSTRIAL AREA NARAINA NEW DELHI-110028
+INDUSTRIAL AREA NARAINA NEW DELHI-110028
+GSTIN
+UIN
+OZAEJPB1479DIZS
+GSTIN
+UIN
+OZAEJPB1479DIZS
+SN.
+Description of Goods
+HSN/ SAC
+Qty: |Unit
+Price
+Amount(?)
+ABS 920 NATURAL
+39033000
+3,000.00 |KGS:
+137.00
+4,11,000.00
+2
+MAKROLON 2407P 550115 BKISOW
+39074000
+500.00 |KGS
+186.00
+93,000.00
+5,04,000.00
+Add
+CGST
+9.00 %
+45,360.00
+Add
+SGST
+9.00 %
+45,360.00
+Grand Total
+3,500.00 Units
+5,94,720.00
+Rupees Five Lakh Ninety Four Thousand Seven Hundred Twenty Only
+Declaration
+Certified that the particulars given above are correct:
+Regd Office
+C-26/C, Mansrover   Garden, New Delhi -110015
+Bank Details
+AXIS BANK LTD,PUNJABI BAGH,NEW DELHI-110026
+A/C # 921030007302221,IFSC CODE
+UTIBO000478.
+Terms & Conditions
+Receiver'$ Signature
+E& OE_
+1
+Interest
+249 p.a:
+on all overdue
+Digitally signed
+for PSA POLYMERS PVT. LTD
+Nageen
+ByNlageen Jain
+2. Subject to 'Delhi' Jurisdiction only.
+Pnt2ge18/2023
+Jain
+11455 AM +05'30'
+Authorised Signatory
+Copy

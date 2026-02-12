@@ -1,0 +1,36 @@
+{
+  "invoic_id": "25SJQMRW00020005",
+  "invoice_date": "2025-12-06",
+  "due_date": null,
+  "seller": {
+    "name": "YOGENDRA SINGH CHOUHAN",
+    "gstin": "08AICPC9127C2ZN",
+    "address": "Shop 266/Sh-b/16, Sector-26, Zone-266, Pratap Nagar Housing Board Yojana, Sanganer, Pratap Nagar, Jaipur"
+  },
+  "buyer": {
+    "name": "Nisha",
+    "gstin": null,
+    "state": "Rajasthan(8)"
+  },
+  "items": [
+    {
+      "description": "Paneer Butter Masala",
+      "hsn_sac": "996331",
+      "quantity": 1,
+      "rate": 240,
+      "amount": 160
+    },
+    {
+      "description": "Tawa Butter Roti",
+      "hsn_sac": null,
+      "quantity": 3,
+      "rate": 20,
+      "amount": 42
+    }
+  ],
+  "subtotal": 300,
+  "rounding": 0,
+  "total": 210,
+  "currency": "INR",
+  "status": "Pending"
+}

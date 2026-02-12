@@ -1,0 +1,187 @@
+Tax Invoice
+ORIGINAL For Recipient
+Tax Invoice on behalf of -
+Legal Entity Name : YOGENDRA SINGH CHOUHAN
+Restaurant Name : KHANDELWAL DHABA
+Restaurant Address : Shop 266/Sh-b/16, Sector-26, Zone-266, Pratap Nagar Housing Board Yojana,
+Sanganer, Pratap Nagar, Jaipur
+Restaurant GSTIN : 08AICPC9127C2ZN
+Restaurant FSSAI : 12225027000399
+Invoice No. : 25SJQMRW00020005
+Invoice Date : 06/12/2025
+Customer Name : Nisha
+Delivery Address : Pg for girls, 302017
+State name & Place of Supply: Rajasthan(8)
+HSN Code : 996331
+Service Description : Restaurant Service
+Particulars
+Gross
+value
+Discount
+Net
+value
+CGST
+(Rate)
+CGST
+(INR)
+SGST
+(Rate)
+SGST
+(INR)
+Total
+1 x Paneer Butter Masala
+240
+80
+160
+2.5%
+4
+2.5%
+4
+168
+3 x Tawa Butter Roti
+60
+20
+40
+2.5%
+1
+2.5%
+1
+42
+Item(s) Total
+300
+100
+200
+5
+5
+210
+Total Value
+200
+5
+5
+210
+Amount (in words): Two Hundred Ten Rupees And Zero Paisa Only
+Amount of INR 210 settled through digital mode/payment received against Order ID: 7549577041 dated
+2025-12-06.
+Supply attracts reverse charge : No
+For ETERNAL LIMITED (FORMERLY KNOWN AS ZOMATO LIMITED)
+Eternal PAN : AADCD4946L
+Eternal CIN : L93030DL2010PLC198141
+Eternal GST : 08AADCD4946L1ZA
+Eternal FSSAI : 10019064001810
+Authorised Signatory
+Powered by TCPDF (www.tcpdf.org)
+ORIGINAL FOR RECIPIENT
+Tax Invoice
+ETERNAL LIMITED (FORMERLY KNOWN AS ZOMATO LIMITED)
+Address:
+801,802 - 8th Floor Horizon
+Tower JLN Marg, Jaipur,
+Rajasthan 302018
+PAN:
+AADCD4946L
+State:
+Rajasthan
+CIN:
+L93030DL2010PLC198141
+Email ID:
+order@zomato.com
+GSTIN:
+08AADCD4946L1ZA
+Invoice No:
+Z26RJOT020783798
+Invoice Date:
+2025-12-06
+Customer Details
+Name:
+Nisha
+GSTIN:
+UNREGISTERED
+Delivery Address:
+Pg for girls, 302017
+Place of Supply:
+Rajasthan(8)
+Service Details
+HSN Code:
+999799
+Supply Description:
+Other Services N.E.C
+Sr.No
+Particulars
+Taxable Amount
+CGST
+SGST
+Total
+Order ID :7549577041
+Order Date :2025-12-06
+1
+Platform fee
+12.49
+1.13
+1.13
+14.75
+Total
+12.49
+1.13
+1.13
+14.75
+Amount of ₹14.75 settled through digital mode/payment received against Order id (7549577041) dated (2025-12-06)
+Tax is not payable on reverse charge basis
+For Eternal Limited (formerly known as Zomato Limited)
+Authorised Signatory
+Communication Address: Pioneer Square, Ground Floor, Golf Course Extension, Gurugram, Haryana, 122102
+Please refer to https://www.zomato.com/conditions for current version of full terms & conditions which are incorporated in this invoice by reference.
+Powered by TCPDF (www.tcpdf.org)
+Tax Invoice
+ORIGINAL For Recipient
+Tax Invoice on behalf of -
+Delivery Partner Name: Gaurav Meena
+Delivery Partner City/ State: Rajasthan
+Invoice No. : 25K7OJ9D00000243
+Invoice Date : 06/12/2025
+Customer Name : Nisha
+Delivery Address : Pg for girls
+State name & Place of Supply: Rajasthan(8)
+HSN Code : 996813
+Service Description : Local delivery service
+Particulars
+Gross
+value
+Discount
+Net
+value
+CGST
+(Rate)
+CGST
+(INR)
+SGST
+(Rate)
+SGST
+(INR)
+Total
+Fee for delivery services
+57
+46
+11
+9%
+0.99
+9%
+0.99
+12.98
+Total Value
+57
+46
+11
+0.99
+0.99
+12.98
+Amount (in words): Twelve Rupees And Ninety Eight Paisa Only
+Amount of INR 12.98 settled through digital mode/payment received against Order Id: 7549577041
+dated 06/12/2025.
+Supply attracts reverse charge : No
+For ETERNAL LIMITED (FORMERLY KNOWN AS ZOMATO LIMITED)
+Eternal PAN: AADCD4946L
+Eternal CIN: L93030DL2010PLC198141
+Eternal GST : 08AADCD4946L1ZA
+Eternal FSSAI : 10019064001810
+Authorised Signatory
+Powered by TCPDF (www.tcpdf.org)

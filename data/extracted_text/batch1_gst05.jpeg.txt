@@ -1,0 +1,128 @@
+TAX INVOICEi828)
+GSTIN:  24ACMPL3743K1ZD
+PAN: ACMPL3743K
+Name: Bonrix Software Systems
+Address:
+A - 801, Samudra Complex; Near Classic Gold Hotel, Off C. G. Road; Ahmedabad; Gujarat 380006
+Invoice No: GSTI2017-18/0117
+Date Of Invoice: 11-10-2017 11;07 AM
+Details Of Receiver(Billed TO)
+Details Of Consignee(Shipped to)
+Name: EASOVATION SOLUCTIONS
+Name:
+EASOVATION SOLUCTIONS
+Address: A
+801, Samudra Complex;
+Address:
+801, Samudra Complex;
+Near Classic Gold Hotel,
+Near Ciassic Gold Hotel,
+Off C. G. Road, Ahmedabad,
+Off C. G_
+Road, Ahmedabad;
+Gujarat 380006
+Gujarat 380006
+State: Gujarat
+State: Gujarat
+State Code: 24
+State Code: 24
+GSTIN: 24ACMPL3743KIZD
+GSTIN:24ACMPL3743K1ZD
+Item
+HSNISAC
+Ratelltem?
+Discount?
+Taxable
+CGST
+SGST
+IGST
+CESS
+Total
+Value?
+Bonrix GST Billing Solution
+85238020
+5,000.00
+0.00
+5000.00
+450.00
+450.00
+5900.00
+20 % of software and web cost
+as AMC after first free year of technical
+%
+@9%
+support
+Bonrix NDNC Filtering
+85238020
+2,000.00
+0.00
+2000.00
+180.00
+180.00
+2360.00
+Month
+9%
+@9%
+Bonrix RechargeGrid API User
+440452
+5,100.00
+0.00
+5100.00
+459.00
+459.00
+6018.00
+Provider (Both)
+9%
+@9%
+Bonrix Recharge Software
+85238020
+44,000.00
+0.00
+44000.00
+3960.00
+3960.00
+51920.00
+20 % of software and web cost
+as AMC after first free year of technical
+1%
+@9%
+support
+Bonrix Advance SMS Software
+85238020
+12,000.00
+0.00
+12000.00
+1080.00
+1080.00
+14160.00
+9%
+@9%
+Totall
+68100.00
+6129.00
+6129.00
+0.00
+0.00
+80358.00
+Taxable amount
+< 68100.00
+Total Taxt
+12258.00
+Invoice Total
+80358.00
+Round Invoice Total
+< 80358.00
+Invoice Total(ln Words)
+Eighty Thousand Three Hundred Fifty Eight Only
+*(UPayment to be made by cheque in favour of Bonrix Software Systems
+(2)Payment should be made as per terms of payment.
+(3iPayment Mode RTGS or NEFT or cheque
+(41Goods once sold will not be taken back or exchangeed:
+Notes
+If you have any question concerning this invoice
+call +91-79-26426364
+For Bonrix Software Systems
+(Signature)
+Thank Youl
+SUBJECT TO AHMEDABAD JURISDICTION
+Qty

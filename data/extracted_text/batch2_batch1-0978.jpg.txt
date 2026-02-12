@@ -1,0 +1,77 @@
+Invoice
+no: 59482422
+Date of issue:
+02/22/2016
+Seller:
+Client:
+Avila-Espinoza
+Davis, Miller and Mcfarland
+64814 Griffin Corners Apt: 910
+3052 Mark Spur Apt:
+334
+South Jaymouth, MO 07341
+New Alan, OH 75150
+Tax Id: 962-83-8261
+Tax Id: 929-85-7651
+IBAN: GB18TPJX08067082776061
+ITEMS
+No.
+Description
+Qty
+UM
+Net price
+Net worth
+VAT [%]
+Gross
+worth
+Plush Carpet for Living Room
+3,00
+each
+20,36
+61,08
+10%
+67,19
+Fluffy Rug Thick Bed Room
+Carpets Anti-slip Floor G
+2
+3D Printed Mat Vortex Illusion
+2,00
+each
+11,63
+23,26
+10%
+25,59
+Living room Rug Carpet Floors
+Doors Round Mat
+3
+Modern Tribal Geometric 4X6
+4,00
+each
+183,77
+735,08
+10%
+808,59
+Indo Gabbeh Wool & Bamboo
+Silk Oriental Rug Carpet
+Rectangle Faux Fur Sheepskin
+1,00
+each
+29,95
+29,95
+10%
+32,95
+Rug Fluffy Area Rug Floor
+Carpets Dark Pink
+SUMMARY
+VAT [%]
+Net worth
+VAT
+Gross worth
+10%
+849,37
+84,94
+934,31
+Total
+$ 849,37
+$ 84,94
+$ 934,31

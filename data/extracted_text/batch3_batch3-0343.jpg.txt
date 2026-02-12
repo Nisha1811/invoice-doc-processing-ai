@@ -1,0 +1,74 @@
+Invoice
+Due Date
+Sept: 19, 2023
+Number: 842290 Date:
+12, 2023
+AE: Blake Montreal
+3588 boulevard Poirier
+Montreal
+H4R 2J5
+A.E: Blake Montreal None
+Montreal
+H4R 2J5
+TAX RATE &
+TAX AMOUNT
+TOTAL AMOUNT
+ITEM
+QTY
+PRICE (INR)
+TYPE
+(INR)
+(INR)
+3M SJ5302 Bumpon CLR
+3
+S291
+18% IGST
+57.97
+873
+2.2mm x 7.9mm
+DC #3110 Silicone
+4
+S1010
+18% IGST
+57.97
+4040
+4OLBS.
+3M GLARESHLD
+5
+S8
+18% IGST
+57.97
+40
+OUTBD WGTP (RH)
+Dynabrade 10673
+S76
+18% IGST
+57.97
+532
+Regulator
+3M 420 Lead Foil Dark
+8102
+18% IGST
+57.97
+714
+Silver 1.5" x 36yds
+Loctite 4981
+7
+S21
+18% IGST
+57.97
+147
+Superbonder
+3M SIB Roloc Disc 2" A
+6
+S1
+18% IGST
+57.97
+VFN
+3M SN11 Particulate
+S60
+18% IGST
+57.97
+60
+Filter N95
+Aug:

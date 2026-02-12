@@ -1,0 +1,64 @@
+{
+  "invoice_id": "12342928",
+  "invoice_date": "2019-12-04",
+  "due_date": null,
+  "seller": {
+    "name": "Robinson and Sons",
+    "gstin": "971-87-2877, 921-81-0142",
+    "address": "8483 Wilson Course, PSC 6673, Box 8963, Walkerchester, CO 86444, APO AA 63044"
+  },
+  "buyer": {
+    "name": "Hanna, Mathis and Zuniga",
+    "gstin": null,
+    "state": null
+  },
+  "items": [
+    {
+      "description": "Size 3y Nike Air Speed Turf (PS)",
+      "hsn_sac": null,
+      "quantity": 1,
+      "rate": 75.0,
+      "amount": 300.0
+    },
+    {
+      "description": "Sneakers Shoe BV2526 100",
+      "hsn_sac": null,
+      "quantity": 2,
+      "rate": 19.99,
+      "amount": 39.98
+    },
+    {
+      "description": "LSOO Jr Soccer Cleats Size 1.5",
+      "hsn_sac": null,
+      "quantity": 3,
+      "rate": 46.99,
+      "amount": 187.96
+    },
+    {
+      "description": "Size 6Y Nike Shoes Size 7",
+      "hsn_sac": null,
+      "quantity": 2,
+      "rate": 8.65,
+      "amount": 17.3
+    },
+    {
+      "description": "Nike Ty Black",
+      "hsn_sac": null,
+      "quantity": 1,
+      "rate": 15.0,
+      "amount": 16.5
+    },
+    {
+      "description": "Timberland Kid's Brown Field Scuff-Proof Boots Size NWT The Childrens Place Boys",
+      "hsn_sac": null,
+      "quantity": 2,
+      "rate": 39.99,
+      "amount": 87.98
+    }
+  ],
+  "subtotal": 745.17,
+  "rounding": null,
+  "total": 819.69,
+  "currency": "INR",
+  "status": "Pending"
+}

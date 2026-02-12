@@ -1,0 +1,57 @@
+{
+  "invoice_id": "GSTI2017-18/0117",
+  "invoice_date": "2017-10-11",
+  "due_date": null,
+  "seller": {
+    "name": "Bonrix Software Systems",
+    "gstin": "24ACMPL3743K1ZD",
+    "address": "A - 801, Samudra Complex; Near Classic Gold Hotel, Off C. G. Road; Ahmedabad; Gujarat 380006"
+  },
+  "buyer": {
+    "name": "EASOVATION SOLUCTIONS",
+    "gstin": null,
+    "state": "Gujarat"
+  },
+  "items": [
+    {
+      "description": "Bonrix GST Billing Solution",
+      "hsn_sac": "85238020",
+      "quantity": 5000.0,
+      "rate": 5.0,
+      "amount": 25000.0
+    },
+    {
+      "description": "Bonrix NDNC Filtering",
+      "hsn_sac": "85238020",
+      "quantity": 2000.0,
+      "rate": 2.0,
+      "amount": 4000.0
+    },
+    {
+      "description": "Bonrix RechargeGrid API User",
+      "hsn_sac": "440452",
+      "quantity": 5100.0,
+      "rate": 5.1,
+      "amount": 52230.0
+    },
+    {
+      "description": "Bonrix Recharge Software",
+      "hsn_sac": "85238020",
+      "quantity": 44000.0,
+      "rate": 44.0,
+      "amount": 193200.0
+    },
+    {
+      "description": "Bonrix Advance SMS Software",
+      "hsn_sac": "85238020",
+      "quantity": 12000.0,
+      "rate": 12.0,
+      "amount": 144000.0
+    }
+  ],
+  "subtotal": 68100.0,
+  "rounding": 0.0,
+  "total": 80358.0,
+  "currency": "INR",
+  "status": "Pending"
+}

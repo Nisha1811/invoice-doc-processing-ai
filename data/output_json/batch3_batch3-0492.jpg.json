@@ -1,0 +1,71 @@
+{
+  "invoice_id": "482193",
+  "invoice_date": "2023-09-18",
+  "due_date": null,
+  "seller": {
+    "name": "BIOROOF SYSTEMS",
+    "gstin": "",
+    "address": "1550 Yorkton Court, BURLINGTON, LZP 5B7"
+  },
+  "buyer": {
+    "name": "brian@brianbossierdesign.com",
+    "gstin": "",
+    "state": ""
+  },
+  "items": [
+    {
+      "description": "3M 16611 Head Refill",
+      "hsn_sac": "",
+      "quantity": 3,
+      "rate": 54,
+      "amount": 162
+    },
+    {
+      "description": "Devcon 14260 2-Ton",
+      "hsn_sac": "",
+      "quantity": 1,
+      "rate": 20,
+      "amount": 20
+    },
+    {
+      "description": "Epoxy Clear 50ml",
+      "hsn_sac": "",
+      "quantity": 5,
+      "rate": 9,
+      "amount": 45
+    },
+    {
+      "description": "735 Instant Adhesive",
+      "hsn_sac": "",
+      "quantity": 10,
+      "rate": 0.45,
+      "amount": 4.5
+    },
+    {
+      "description": "3M SJ3572",
+      "hsn_sac": "",
+      "quantity": 1,
+      "rate": 193.5,
+      "amount": 193.5
+    },
+    {
+      "description": "Scotchmate Hook 1.5\"",
+      "hsn_sac": "",
+      "quantity": 1,
+      "rate": 215,
+      "amount": 215
+    },
+    {
+      "description": "3M Superbuff Polishing",
+      "hsn_sac": "",
+      "quantity": 5,
+      "rate": 83.15,
+      "amount": 415.75
+    }
+  ],
+  "subtotal": 9332,
+  "rounding": 0,
+  "total": 9957,
+  "currency": "INR",
+  "status": "Paid"
+}

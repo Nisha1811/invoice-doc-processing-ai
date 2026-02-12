@@ -1,0 +1,43 @@
+{
+  "invoice_id": "62788012",
+  "invoice_date": "2013-03-12",
+  "due_date": null,
+  "seller": {
+    "name": "Barker-Fletcher",
+    "gstin": "977-94-1841",
+    "address": "4689 Pamela Court Suite 384, Courtneychester, UT 24853, South Elizabeth, HI 42034"
+  },
+  "buyer": {
+    "name": "Anderson, Webb and Perkins",
+    "gstin": "999-97-8734",
+    "state": null
+  },
+  "items": [
+    {
+      "description": "VINTAGE ANTIQUE BRASS",
+      "hsn_sac": null,
+      "quantity": 2,
+      "rate": 60,
+      "amount": 120
+    },
+    {
+      "description": "TABLE TOP WINE BOTTLE OPENER /WOOD HANDLE",
+      "hsn_sac": null,
+      "quantity": 2,
+      "rate": 14.98,
+      "amount": 82.39
+    },
+    {
+      "description": "Wine Bottle Rack Goblet Glass Holder Storage Organizer",
+      "hsn_sac": null,
+      "quantity": 3,
+      "rate": 5,
+      "amount": 55
+    }
+  ],
+  "subtotal": 219.89,
+  "rounding": 0,
+  "total": 219.89,
+  "currency": "INR",
+  "status": "Pending"
+}

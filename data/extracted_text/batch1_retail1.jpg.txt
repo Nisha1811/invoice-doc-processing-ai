@@ -1,0 +1,37 @@
+Invoice
+acct
+1N8CpQGmFzQxIIDx
+Invoice number
+257667
+Date of issue
+Oct. 19,2023
+Date due
+Nov. 21,2023
+acct_1NBCpQGmFzQxIIDx
+Bill to
+BLUE SPARK DESIGN
+S7139 USD due Nov. 21, 2023
+Payonline
+Description
+Quantity
+unit_price
+Amount
+3M 471 Yellow Vinyl Tape
+8105
+S735
+3M 471 Yellow Vinyl Tape
+Devcon 14210 5 min. Epoxy
+10
+S7
+S70
+Devcon 14210 5 min: Epoxy
+3M 05440 Stikit Hand Block 5"
+S15
+8135
+3M 05440 Stikit Hand Block 5"
+SubTotal:
+S9963
+Total:
+S9963
+Amount due:
+S7139 USD

@@ -1,0 +1,98 @@
+Invoice
+no: 12342928
+Date of issue:
+04/12/2019
+Seller:
+Client:
+Robinson and Sons
+Hanna, Mathis and Zuniga
+8483 Wilson Course
+PSC 6673, Box 8963
+Walkerchester, CO 86444
+APO AA 63044
+Tax Id: 971-87-2877
+Tax Id: 921-81-0142
+IBAN: GBSSLIBR47199932131496
+ITEMS
+No.
+Description
+Qty
+UM
+Net price
+Net worth
+VAT [%]
+Gross
+worth
+Size 3y Nike Air Speed Turf (PS)
+4,00
+each
+75,00
+300,00
+10%
+330,00
+Sneakers Shoe BV2526 100
+White/Blue/Red
+2
+Lotto Youth Boys Fuerzapura
+2,00
+each
+19,99
+39,98
+10%
+43,98
+LSOO Jr Soccer Cleats Size 1.5
+Black Yellow N1385
+3
+Nike Air Jordan Space Jam XI 45
+4,00
+each
+46,99
+187,96
+10%
+206,76
+Size 6Y
+Nike Shoes Size 7
+2,00
+each
+8,65
+17,30
+10%
+19,03
+5
+Nike Ty Black
+1,00
+each
+15,00
+15,00
+10%
+16,50
+6
+Timberland Kid's Brown Field
+2,00
+each
+39,99
+79,98
+10%
+87,98
+Scuff-Proof Boots Size
+NWT The Childrens Place Boys
+5,00
+each
+20,99
+104,95
+10%
+115,44
+Tan Lace Up Boots 4
+SUMMARY
+VAT [%]
+Net worth
+VAT
+Gross worth
+10%
+745,17
+74,52
+819,69
+Total
+$ 745,17
+$ 74,52
+$ 819,69

@@ -1,0 +1,109 @@
+Invoice
+no: 87844093
+Date of issue:
+04/09/2021
+Seller:
+Client:
+Snyder-Lane
+Lozano PLC
+4396 Gonzales Mountain
+487 Gonzales Pass
+Charlesfort, TN 93137
+West Christianmouth, NM 51653
+Tax Id: 938-84-5860
+Tax Id: 988-77-6239
+IBAN: GB68LOJQ78766024838484
+ITEMS
+No.
+Description
+Qty
+UM
+Net price
+Net worth
+VAT [%]
+Gross
+worth
+Custom Build HP Desktop
+3,00
+each
+329,00
+987,00
+10%
+1 085,70
+Computer 16GB
+2TB
+SSD
+Windows 10 Windows
+PC WiFi
+2
+Fast HP Desktop PC Computer
+3,00
+each
+201,99
+605,97
+10%
+666,57
+Dual Core 3.0Ghz 8GB 2TB
+Windows 10 Pro WIFI monitor
+3
+Dell Optiplex All in One
+1,00
+each
+129,99
+129,99
+10%
+142,99
+Windows 10 Desktop Computer
+780 3.OGHz 4GB 250GB 19 LCD
+SAMA RGB Gaming PC Desktop
+3,00
+each
+400,00
+1 200,00
+10%
+1 320,00
+Computer i5 3.7GHz Nvidia GTX
+1060 16GB Windows 10
+5
+HP Desktop Computer 400 G1
+5,00
+each
+139,95
+699,75
+10%
+769,73
+Core i3 3.4GHz 8GB 256GB SSD
+19" LCD Windows 10 PC
+HP ProDesk G1 Desktop
+2,00
+each
+119,95
+239,90
+10%
+263,89
+Computer Core i3 3.4GHz 8GB
+5O0GB HD 19" LCD Windows 10
+PC
+CUSTOM BUILT AMD RYZEN
+2,00
+each
+1 400,00
+2 800,00
+10%
+3 080,00
+THREADRIPPER GAMING
+COMPUTER
+32 GB RAM,
+SUMMARY
+VAT [%]
+Net worth
+VAT
+Gross worth
+10%
+6 662,61
+666,26
+328,87
+Total
+$ 6 662,61
+$ 666,26
+$ 7 328,87

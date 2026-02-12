@@ -1,0 +1,57 @@
+{
+  "invoice_id": "35806662",
+  "invoice_date": "2021-01-27",
+  "due_date": null,
+  "seller": {
+    "name": "Fields-Ward",
+    "gstin": null,
+    "address": "6902 Patricia Greens Suite 836, Yuborough, KS 06094"
+  },
+  "buyer": {
+    "name": "Matthews-Rodriguez",
+    "gstin": null,
+    "state": null
+  },
+  "items": [
+    {
+      "description": "HP XW9400 AMD Dual Core",
+      "hsn_sac": null,
+      "quantity": 2,
+      "rate": 225,
+      "amount": 450
+    },
+    {
+      "description": "SAMA RGB Gaming PC Desktop",
+      "hsn_sac": null,
+      "quantity": 4,
+      "rate": 400,
+      "amount": 1600
+    },
+    {
+      "description": "Computer i5 3.7GHz Nvidia GTX 1060 16GB Windows 10",
+      "hsn_sac": null,
+      "quantity": 3,
+      "rate": 289.98,
+      "amount": 869.94
+    },
+    {
+      "description": "Optiplex 790 Quad Core i5 8GB 480GB SSD Windows 10 Wifi",
+      "hsn_sac": null,
+      "quantity": 1,
+      "rate": 89.99,
+      "amount": 89.99
+    },
+    {
+      "description": "Computer PC Core 2 Duo WINDOWS 10 + LCD KB + MS",
+      "hsn_sac": null,
+      "quantity": 5,
+      "rate": 69.95,
+      "amount": 349.75
+    }
+  ],
+  "subtotal": 2779.72,
+  "rounding": 0,
+  "total": 3057.69,
+  "currency": "INR",
+  "status": "Pending"
+}

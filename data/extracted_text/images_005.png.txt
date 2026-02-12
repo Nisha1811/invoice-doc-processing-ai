@@ -1,0 +1,59 @@
+Garza-Norris
+05329 Montgomery Summit
+East Anthonymouth, CT 11866
+VAT Number Rc33944645425
+Sanchez Inc
+Ryan Davis
+19780 Miller Rest Apt: 044
+West Kristenfurt, MT 95623
+Kenya
+Invoice# 614625
+Date 16.07.2011
+Amount Due €113.98
+Item
+Description
+Unit Cost
+Quantity
+Line total
+8
+integrate e-business web services
+49.88
+5.98
+970.45
+6
+embrace B2C markets
+49.63
+4.44
+65.74
+10
+revolutionize strategic action-items
+13.79
+6.79
+110.43
+reinvent e-business paradigms
+93.89
+8.42
+604.07
+10
+mesh user-centric interfaces
+47.31
+4.83
+121.37
+3
+redefine robust web services
+68.71
+9.52
+564.01
+architect distributed systems
+52.0
+7.46
+122.05
+Subtotal 168.65
+Discount
+18.56% -18.49
+Total €699.63
+Please pay your invoice within 30 days of receiving it:
+Terms
+These are our terms and conditions.
+Notes
+Thank you for being our customer

@@ -1,0 +1,71 @@
+{
+  "invoive_id": "614625",
+  "invoice_date": "2011-07-16",
+  "due_date": null,
+  "seller": {
+    "name": "Garza-Norris",
+    "gstin": "Rc33944645425",
+    "address": "05329 Montgomery Summit, East Anthonymouth, CT 11866"
+  },
+  "buyer": {
+    "name": "Sanchez Inc",
+    "gstin": null,
+    "state": "Kenya"
+  },
+  "items": [
+    {
+      "description": "integrate e-business web services",
+      "hsn_sac": null,
+      "quantity": 5.98,
+      "rate": 49.88,
+      "amount": 970.45
+    },
+    {
+      "description": "embrace B2C markets",
+      "hsn_sac": null,
+      "quantity": 4.44,
+      "rate": 49.63,
+      "amount": 65.74
+    },
+    {
+      "description": "revolutionize strategic action-items",
+      "hsn_sac": null,
+      "quantity": 6.79,
+      "rate": 13.79,
+      "amount": 110.43
+    },
+    {
+      "description": "reinvent e-business paradigms",
+      "hsn_sac": null,
+      "quantity": 8.42,
+      "rate": 93.89,
+      "amount": 604.07
+    },
+    {
+      "description": "mesh user-centric interfaces",
+      "hsn_sac": null,
+      "quantity": 4.83,
+      "rate": 47.31,
+      "amount": 121.37
+    },
+    {
+      "description": "redefine robust web services",
+      "hsn_sac": null,
+      "quantity": 9.52,
+      "rate": 68.71,
+      "amount": 564.01
+    },
+    {
+      "description": "architect distributed systems",
+      "hsn_sac": null,
+      "quantity": 7.46,
+      "rate": 52.0,
+      "amount": 122.05
+    }
+  ],
+  "subtotal": 168.65,
+  "rounding": 0,
+  "total": 699.63,
+  "currency": "EUR",
+  "status": "Pending"
+}

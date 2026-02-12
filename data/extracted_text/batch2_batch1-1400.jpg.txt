@@ -1,0 +1,57 @@
+Invoice
+no: 14037981
+Date of issue:
+04/13/2021
+Seller:
+Client:
+Williams, Moore and Wang
+Berg, Lang and Maynard
+6912 Gonzalez Parks
+6481 Brenda Mills
+Lake Petermouth, ID 35934
+Medinaville, AR 71900
+Tax Id: 945-73-3421
+Tax Id: 931-73-1498
+IBAN: GB1SMMZE07897468550427
+ITEMS
+No.
+Description
+Qty
+UM
+Net price
+Net worth
+VAT [%]
+Gross
+worth
+NWT $1200 ].Crew Silk Chiffon
+1,00
+each
+295,00
+295,00
+10%
+324,50
+Ivory Wedding Dress with
+Beading
+2
+Vintage AGB Black Velvet Maxi
+3,00
+each
+69,96
+209,88
+10%
+230,87
+Dress
+Mandarin Collar
+SUMMARY
+VAT [%]
+Net worth
+VAT
+Gross worth
+10%
+504,88
+50,49
+555,37
+Total
+$ 504,88
+$ 50,49
+$ 555,37

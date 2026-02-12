@@ -1,0 +1,48 @@
+Invoice
+no: 88273503
+Date of issue:
+01/17/2021
+Seller:
+Client:
+Clark and Sons
+Rodriguez-Jennings
+678 Sonya Shores
+PSC 1100,
+Box 6819
+Port Christophershire, ND 03997
+APO AP 69267
+Tax Id: 983-90-0612
+Tax Id: 941-79-6390
+IBAN: GBS8KHJM79703180709994
+ITEMS
+No.
+Description
+Qty
+UM
+Net price
+Net worth
+VAT [%]
+Gross
+worth
+AMD Dual Core 3.9Ghz 4GB
+2,00
+each
+249,99
+499,98
+10%
+549,98
+DDR3 S00GB WiFi Windows 10
+office Desktop PC Computer
+SUMMARY
+VAT [%]
+Net worth
+VAT
+Gross worth
+10%
+499,98
+50,00
+549,98
+Total
+$ 499,98
+$ 50,00
+$ 549,98

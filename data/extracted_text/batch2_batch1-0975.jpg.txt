@@ -1,0 +1,58 @@
+Invoice
+no: 55735711
+Date of issue:
+11/03/2017
+Seller:
+Client:
+Reese, Henderson and Pollard
+Mathis-Berry
+692 Wilson View
+549 Kathleen Radial Apt: 904
+Brownburgh, TN 54526
+Bowmanshire, MT 87259
+Tax Id: 988-70-7095
+Tax Id: 988-82-7811
+IBAN: GB79HHJG70323158079261
+ITEMS
+No.
+Description
+Qty
+UM
+Net price
+Net worth
+VAT [%]
+Gross
+worth
+24" Sale Online Coffee
+4,00
+each
+1 188,00
+4 752,00
+10%
+5 227,20
+Table Marquetry Inlay Floral
+Design Christmas Gift
+2
+6'x3' Marble Dining Table Hakik
+5,00
+each
+8 630,92
+43 154,60
+10%
+47 470,06
+Pietradura Inlay Room Outdoor
+Mosaic Decor H3143
+SUMMARY
+VAT [%]
+Net worth
+VAT
+Gross worth
+10%
+47 906,60
+4 790,66
+52 697,26
+Total
+$ 47 906,60
+$ 4 790,66
+$ 52 697,26
+Top

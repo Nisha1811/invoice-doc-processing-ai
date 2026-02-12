@@ -1,0 +1,36 @@
+{
+  "invoice_id": null,
+  "invoice_date": "2025-04-25",
+  "due_date": "2025-05-02",
+  "seller": {
+    "name": "Star Design Pvt Ltd",
+    "gstin": null,
+    "address": "148, Park Avenue, Po: #, New York 07008, USA"
+  },
+  "buyer": {
+    "name": "Jack Brown",
+    "gstin": null,
+    "state": "New York"
+  },
+  "items": [
+    {
+      "description": "Logo Design",
+      "hsn_sac": null,
+      "quantity": 1,
+      "rate": 50.0,
+      "amount": 50.0
+    },
+    {
+      "description": "Website Design",
+      "hsn_sac": null,
+      "quantity": 1,
+      "rate": 900.0,
+      "amount": 900.0
+    }
+  ],
+  "subtotal": 950.0,
+  "rounding": 0,
+  "total": 950.0,
+  "currency": "INR",
+  "status": "Pending"
+}

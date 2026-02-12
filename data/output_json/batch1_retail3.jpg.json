@@ -1,0 +1,43 @@
+{
+  "invoice_id": "1N8CpQGmFzQxIIDx",
+  "invoice_date": "2023-10-16",
+  "due_date": "2023-11-11",
+  "seller": {
+    "name": "BIO-CIRCLE (DIV OF J.WALTER",
+    "gstin": "",
+    "address": "5977 , Trans-Canada Highway"
+  },
+  "buyer": {
+    "name": "",
+    "gstin": "",
+    "state": ""
+  },
+  "items": [
+    {
+      "description": "3M #94 Tape Primer",
+      "hsn_sac": "",
+      "quantity": 8,
+      "rate": 8105,
+      "amount": 64840
+    },
+    {
+      "description": "Akzo Aerodur HS37092 Primer",
+      "hsn_sac": "",
+      "quantity": 2,
+      "rate": 8168,
+      "amount": 16336
+    },
+    {
+      "description": "3M EC3549 SIW Urethane Adh:",
+      "hsn_sac": "",
+      "quantity": 10,
+      "rate": 141,
+      "amount": 1410
+    }
+  ],
+  "subtotal": 4392,
+  "rounding": 0,
+  "total": 4392,
+  "currency": "USD",
+  "status": "Pending"
+}

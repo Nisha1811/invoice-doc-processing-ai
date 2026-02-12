@@ -1,0 +1,98 @@
+Invoice
+no: 83505253
+Date of issue:
+05/19/2014
+Seller:
+Client:
+Cooper, Cox and Hernandez
+Reeves LLC
+35347 Jessica Cove
+10433 Thomas Meadow Apt: 869
+West Nataliechester, AZ 29166
+South Brittanyview, AR 85831
+Tax Id: 902-78-9913
+Tax Id: 935-80-2622
+IBAN: GBSOFVCF10153644817696
+ITEMS
+No.
+Description
+Qty
+UM
+Net price
+Net worth
+VAT [%]
+Gross
+worth
+Oomphies Boys Ankle Boots
+2,00
+each
+11,99
+23,98
+10%
+26,38
+Shoes Gray Green Kids Size 2
+EUC
+2
+PRIMIGI Armad Blue boys
+1,00
+each
+45,00
+45,00
+10%
+49,50
+everyday casual sneakers shoes
+NEW Size 34/ US 2,5
+3
+Lotto Youth
+Fuerzapura
+2,00
+each
+19,99
+39,98
+10%
+43,98
+L5OO Jr Soccer Cleats Size 1.5
+Black Yellow N1385
+INC International Concepts
+2,00
+each
+73,48
+146,96
+10%
+161,66
+Children Shoes nvyzc7 _
+Black,
+Size Little Kid 2.5
+5
+Adidas Baseball Youth Cleats
+4,00
+each
+11,99
+47,96
+10%
+52,76
+Spikes Kids Shoes Black White
+Size 12K
+Harry Potter Hogwarts Adult
+4,00
+each
+17,48
+69,92
+10%
+76,91
+Child Robe Cloak Halloween
+COS Costumes Party Xmas
+SUMMARY
+VAT [%]
+Net worth
+VAT
+Gross worth
+10%
+373,80
+37,38
+411,18
+Total
+$ 373,80
+$ 37,38
+$ 411,18
+Boys

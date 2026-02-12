@@ -1,0 +1,27 @@
+{
+  "invoice_id": "",
+  "invoice_date": "",
+  "due_date": "",
+  "seller": {
+    "name": "",
+    "gstin": "",
+    "address": ""
+  },
+  "buyer": {
+    "name": "",
+    "gstin": "",
+    "address": ""
+  },
+  "items": [
+    {
+      "description": "",
+      "qty": 0,
+      "price": 0,
+      "amount": 0
+    }
+  ],
+  "subtotal": 0,
+  "tax": 0,
+  "total": 0,
+  "status": ""
+}

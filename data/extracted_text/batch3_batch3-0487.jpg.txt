@@ -1,0 +1,48 @@
+Invoice # 153635
+Email: brian@brianbossierdesign com
+Call: +1-623-777-9044
+Fax: +012340-908-890
+Client Information
+Abrasive Technology Inc:
+Address: 8400 Green Meadows Drive,Lewis Center,43035
+Call: +1-908-567-0987
+Email: info@clientdomain.com
+Payment Details
+Bill Amount: $4955
+Bill Date:
+8, 2023
+Payment Status: Paid
+Delivery Date:
+8, 2023
+Purchase Date: Sept. 14, 2023
+ITEM
+Quantity
+Unit Price
+Sub Total
+3M 25A88C Protective
+2
+S178
+S356
+Tape 24"
+Nozzle 300-461 Large
+10
+S1
+$10
+for 200ml
+3M 2510 Black Sealer
+S217
+S217
+Tape
+#174 DIC Carpet Tape
+813
+8117
+2"
+Loctite 638 Retain
+8119
+S952
+Compound
+Total Amount:$8633
+Tax: $ 90 (10% on bill)
+Bill Amount: S4955
+Aug:
+Aug:

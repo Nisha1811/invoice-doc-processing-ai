@@ -1,0 +1,57 @@
+{
+  "invoice_id": "894550",
+  "invoice_date": null,
+  "due_date": null,
+  "seller": {
+    "name": "BOUTHILLIER & BEAUDOIN INC_",
+    "gstin": "",
+    "address": "4640 Boul. Kimber,St-Hubert,J3Y 8K5"
+  },
+  "buyer": {
+    "name": null,
+    "gstin": null,
+    "state": ""
+  },
+  "items": [
+    {
+      "description": "3M 1181 EMI Copper",
+      "hsn_sac": "",
+      "quantity": 2,
+      "rate": 7,
+      "amount": 14
+    },
+    {
+      "description": "EPOCAST 1628-A/B",
+      "hsn_sac": "",
+      "quantity": 1,
+      "rate": 435,
+      "amount": 435
+    },
+    {
+      "description": "OFF-WH 4lb",
+      "hsn_sac": "",
+      "quantity": 1,
+      "rate": null,
+      "amount": null
+    },
+    {
+      "description": "3M 233+ Perform.",
+      "hsn_sac": "",
+      "quantity": 1,
+      "rate": 8,
+      "amount": 8
+    },
+    {
+      "description": "Masking Tape",
+      "hsn_sac": "",
+      "quantity": 1,
+      "rate": 26,
+      "amount": 26
+    }
+  ],
+  "subtotal": 4976,
+  "rounding": null,
+  "total": 4981,
+  "currency": "INR",
+  "status": "Paid"
+}

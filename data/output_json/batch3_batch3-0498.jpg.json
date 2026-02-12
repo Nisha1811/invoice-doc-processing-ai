@@ -1,0 +1,85 @@
+{
+  "invoice_id": "827343",
+  "invoice_date": "2023-07-30",
+  "due_date": null,
+  "seller": {
+    "name": "DBA ENGINEERING LTD.",
+    "gstin": "",
+    "address": "370 Steelcase Road East,MARKHAM,L3R 162"
+  },
+  "buyer": {
+    "name": "Brian @ Brian Bossier Design",
+    "gstin": "",
+    "state": ""
+  },
+  "items": [
+    {
+      "description": "3M 4516 S/C Vinyl",
+      "hsn_sac": "",
+      "quantity": 1,
+      "rate": 58,
+      "amount": 58
+    },
+    {
+      "description": "Foam Tape",
+      "hsn_sac": "",
+      "quantity": 1,
+      "rate": 279,
+      "amount": 279
+    },
+    {
+      "description": "3M Aluminum Foil",
+      "hsn_sac": "",
+      "quantity": 1,
+      "rate": 305,
+      "amount": 305
+    },
+    {
+      "description": "Tape 1\"X18yds",
+      "hsn_sac": "",
+      "quantity": 1,
+      "rate": 44,
+      "amount": 44
+    },
+    {
+      "description": "3M 78 Spray Adhesive",
+      "hsn_sac": "",
+      "quantity": 1,
+      "rate": 305,
+      "amount": 305
+    },
+    {
+      "description": "3M 1838 Epoxy Adh.",
+      "hsn_sac": "",
+      "quantity": 1,
+      "rate": 44,
+      "amount": 44
+    },
+    {
+      "description": "GREEN 2oz",
+      "hsn_sac": "",
+      "quantity": 1,
+      "rate": null,
+      "amount": null
+    },
+    {
+      "description": "3M 8210 Dust/Mist",
+      "hsn_sac": "",
+      "quantity": 1,
+      "rate": 258,
+      "amount": 258
+    },
+    {
+      "description": "Respirator N95",
+      "hsn_sac": "",
+      "quantity": 1,
+      "rate": null,
+      "amount": null
+    }
+  ],
+  "subtotal": 3269,
+  "rounding": 0,
+  "total": 1379,
+  "currency": "INR",
+  "status": "Paid"
+}

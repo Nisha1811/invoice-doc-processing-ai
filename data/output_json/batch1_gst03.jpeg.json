@@ -1,0 +1,50 @@
+{
+  "invoice_id": "24WCHGBBOOO02615",
+  "invoice_date": "2024-06-30",
+  "due_date": null,
+  "seller": {
+    "name": "CUREFOODS INDIA PRIVATE LIMITED",
+    "gstin": "29AAJCC0315J1ZQ",
+    "address": "30, First Floor, Laskar, Adugodi, Hosur Road, Bangalore 560095"
+  },
+  "buyer": {
+    "name": "Sarang $",
+    "gstin": null,
+    "state": "Karnataka(29)"
+  },
+  "items": [
+    {
+      "description": "Chocolate Nutty Dates",
+      "hsn_sac": "996331",
+      "quantity": 1,
+      "rate": 100,
+      "amount": 65
+    },
+    {
+      "description": "Pudding",
+      "hsn_sac": null,
+      "quantity": 1,
+      "rate": 74,
+      "amount": 48.1
+    },
+    {
+      "description": "Lasooni Methi Chicken_",
+      "hsn_sac": null,
+      "quantity": 1,
+      "rate": 314,
+      "amount": 204.1
+    },
+    {
+      "description": "Bhindi Chana & Jeera Pulao",
+      "hsn_sac": null,
+      "quantity": 1,
+      "rate": null,
+      "amount": 317.2
+    }
+  ],
+  "subtotal": null,
+  "rounding": null,
+  "total": 358.262,
+  "currency": "INR",
+  "status": "Pending"
+}

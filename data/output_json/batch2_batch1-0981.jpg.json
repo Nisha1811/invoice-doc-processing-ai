@@ -1,0 +1,78 @@
+{
+  "invoice_id": "26343874",
+  "invoice_date": "2013-07-17",
+  "due_date": null,
+  "seller": {
+    "name": "Smith Ltd",
+    "gstin": "916-97-6743, 913-80-4636",
+    "address": "Herring-Floyd, 290 Jodi Gardens, 8113 Hansen Cliff Apt. 826, Charlesview, TN 10958, Port Alice, ID 99663"
+  },
+  "buyer": {
+    "name": null,
+    "gstin": null,
+    "state": null
+  },
+  "items": [
+    {
+      "description": "Microsoft Xbox One X 1TB 4k",
+      "hsn_sac": null,
+      "quantity": 1,
+      "rate": 249.0,
+      "amount": 245.0
+    },
+    {
+      "description": "Ultra HD Console black controller works great",
+      "hsn_sac": null,
+      "quantity": 2,
+      "rate": 1787.0,
+      "amount": 3574.0
+    },
+    {
+      "description": "Cables 500gb,Sony PlayStation",
+      "hsn_sac": null,
+      "quantity": 1,
+      "rate": 100.0,
+      "amount": 550.0
+    },
+    {
+      "description": "PS4 CUH 1215A Jet Black Console wl Controller",
+      "hsn_sac": null,
+      "quantity": 3,
+      "rate": 252.0,
+      "amount": 756.0
+    },
+    {
+      "description": "PS2 Slim Console System",
+      "hsn_sac": null,
+      "quantity": 1,
+      "rate": 1008.0,
+      "amount": 1088.0
+    },
+    {
+      "description": "SCPH-77000 PINK Playstation 2 Tested",
+      "hsn_sac": null,
+      "quantity": 1,
+      "rate": 130.0,
+      "amount": 286.0
+    },
+    {
+      "description": "Nintendo Game Boy Micro",
+      "hsn_sac": null,
+      "quantity": 2,
+      "rate": 2.0,
+      "amount": 4.0
+    },
+    {
+      "description": "Console Bundle Mario Sunshine + Genuine controller LOT",
+      "hsn_sac": null,
+      "quantity": 1,
+      "rate": 175.99,
+      "amount": 175.99
+    }
+  ],
+  "subtotal": 31729.9,
+  "rounding": 0,
+  "total": 349029.9,
+  "currency": "INR",
+  "status": "Pending"
+}

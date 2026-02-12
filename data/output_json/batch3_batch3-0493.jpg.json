@@ -1,0 +1,71 @@
+{
+  "invoce_id": "715825",
+  "invoice_date": "2023-02-00",
+  "due_date": "2023-02-00",
+  "seller": {
+    "name": "",
+    "gstin": "",
+    "address": ""
+  },
+  "buyer": {
+    "name": "CHAPPELL FX",
+    "gstin": "",
+    "state": ""
+  },
+  "items": [
+    {
+      "description": "Anti-Seize",
+      "hsn_sac": "",
+      "quantity": 2,
+      "rate": 84,
+      "amount": 168
+    },
+    {
+      "description": "Plexus 30045",
+      "hsn_sac": "",
+      "quantity": 1,
+      "rate": 8108,
+      "amount": 6480
+    },
+    {
+      "description": "Applicator- 380ml",
+      "hsn_sac": "",
+      "quantity": 3,
+      "rate": 2,
+      "amount": 6
+    },
+    {
+      "description": "3M 268XA Trizact Film",
+      "hsn_sac": "",
+      "quantity": 10,
+      "rate": 0.2,
+      "amount": 20
+    },
+    {
+      "description": "PSA A35",
+      "hsn_sac": "",
+      "quantity": 1,
+      "rate": 845,
+      "amount": 5
+    },
+    {
+      "description": "3M Disc Hand Pad",
+      "hsn_sac": "",
+      "quantity": 6,
+      "rate": 0.5,
+      "amount": 3
+    },
+    {
+      "description": "Tape",
+      "hsn_sac": "",
+      "quantity": 1,
+      "rate": 8105,
+      "amount": 81
+    }
+  ],
+  "subtotal": 8368,
+  "rounding": 0,
+  "total": 8358,
+  "currency": "INR",
+  "status": "Paid"
+}

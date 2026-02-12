@@ -1,0 +1,43 @@
+{
+  "invoice_id": null,
+  "invoice_date": "2023-05-05",
+  "due_date": "2023-05-12",
+  "seller": {
+    "name": "SEND33 EXPRESS PRIVATE LIMITED",
+    "gstin": "O6ABJCS7654KIZQ",
+    "address": "UG 06, MGF METROPOLIS MALL MG ROAD; Gurugram Haryana 122001"
+  },
+  "buyer": {
+    "name": "Freshalicious Super Bazaar Private Limited (Haryana)",
+    "gstin": "O6AACCF6121GIZI",
+    "state": "Haryana"
+  },
+  "items": [
+    {
+      "description": "Reimbursement of Manpower Salary",
+      "hsn_sac": "996813",
+      "quantity": 1,
+      "rate": 654.92,
+      "amount": 236098.66
+    },
+    {
+      "description": "Reimbursement of Manpower Salary",
+      "hsn_sac": "996813",
+      "quantity": 2,
+      "rate": 62.0,
+      "amount": 29120.16
+    },
+    {
+      "description": "Packers",
+      "hsn_sac": null,
+      "quantity": 1,
+      "rate": null,
+      "amount": null
+    }
+  ],
+  "subtotal": 265218.82,
+  "rounding": -0.05,
+  "total": 265219.0,
+  "currency": "INR",
+  "status": "Pending"
+}

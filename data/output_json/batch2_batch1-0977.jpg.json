@@ -1,0 +1,50 @@
+{
+  "invoice_id": "98418938",
+  "invoice_date": "2018-08-31",
+  "due_date": null,
+  "seller": {
+    "name": "Hill-Jones",
+    "gstin": null,
+    "address": "179 Locks Apt: 950, 153 Perkins Port, Jeffreybury, NV 98305, South Zachary, WV 63213"
+  },
+  "buyer": {
+    "name": "Johnson, Anderson and Hartman",
+    "gstin": null,
+    "state": null
+  },
+  "items": [
+    {
+      "description": "Nintendo Disk system Console",
+      "hsn_sac": null,
+      "quantity": 5,
+      "rate": 42,
+      "amount": 210
+    },
+    {
+      "description": "RAM Adapter",
+      "hsn_sac": null,
+      "quantity": 2,
+      "rate": 119.99,
+      "amount": 239.98
+    },
+    {
+      "description": "Sega V Saturn Victor Console",
+      "hsn_sac": null,
+      "quantity": 1,
+      "rate": 119.99,
+      "amount": 119.99
+    },
+    {
+      "description": "Gold PlayStation 4 Slim Limited Edition 1TB Console with Original Box + Bundle",
+      "hsn_sac": null,
+      "quantity": 2,
+      "rate": 420,
+      "amount": 840
+    }
+  ],
+  "subtotal": null,
+  "rounding": null,
+  "total": 1286.99,
+  "currency": "USD",
+  "status": "Pending"
+}

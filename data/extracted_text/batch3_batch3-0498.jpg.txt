@@ -1,0 +1,44 @@
+Invoice # 827343
+Email: brian@brianbossierdesign com
+Call: +1-623-777-9044
+Fax: +012340-908-890
+Client Information
+DBA ENGINEERING LTD.
+Address: 370 Steelcase Road East,MARKHAM,L3R 162
+Call: +1-908-567-0987
+Email: info@clientdomain.com
+Payment Details
+Bill Amount: $1290
+Bill Date: July 30, 2023
+Payment Status: Paid
+Delivery Date: July 30,2023
+Purchase Date:
+27, 2023
+ITEM
+Quantity
+Unit Price
+Sub Total
+3M 4516 S/C Vinyl
+10
+S58
+S580
+Foam Tape
+3M Aluminum Foil
+$31
+S279
+Tape 1"X18yds
+3M 78 Spray Adhesive
+S305
+S305
+3M 1838 Epoxy Adh.
+S44
+8176
+GREEN 2oz
+3M 8210 Dust/Mist
+Respirator N95
+S43
+S258
+Total Amount:S3269
+Tax: $ 90 (10% on bill)
+Bill Amount: S1290
+Aug:

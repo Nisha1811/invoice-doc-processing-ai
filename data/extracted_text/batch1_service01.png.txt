@@ -1,0 +1,41 @@
+Your Company Inc:
+1234 Company St;
+Upload Logo
+Company Town; ST 12345
+PROFESSIONAL
+SERVICES INVOICE
+Bill To
+Invoice #
+0000007
+Customer Name
+Invoice date
+10-02-2023
+1234 Customer St;
+Customer Town, ST 12345
+Due date
+10-16-2023
+QTY
+Description
+Unit Price
+Amount
+Legal Consultation (per hour)
+150.00
+S600.00
+Financial Auditing (per day)
+500.00
+S1OOO.OO
+Business Strategy Session
+700.00
+S700.00
+Architectural Design Review (per session)
+300.00
+S900.00
+Subtotal
+S3200.00
+Sales Tax ( 5% _
+S160.00
+Total (USD)
+S3360.00
+Terms and Conditions
+Payment is due in 14 days
+Please make checks payable to: Your Company Inc:

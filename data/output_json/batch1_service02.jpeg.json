@@ -1,0 +1,36 @@
+{
+  "invoice_id": "",
+  "invoice_date": "2018-06-21",
+  "due_date": "2018-06-28",
+  "seller": {
+    "name": "SC Aissac SRL",
+    "gstin": "19AAXHS7586J1ZS",
+    "address": "Pune, JK (01) IN"
+  },
+  "buyer": {
+    "name": "Test Client US",
+    "gstin": "",
+    "state": ""
+  },
+  "items": [
+    {
+      "description": "Mouse",
+      "hsn_sac": "HSMISAC",
+      "quantity": 23,
+      "rate": 3600.0,
+      "amount": 90747.07
+    },
+    {
+      "description": "Packaging charges",
+      "hsn_sac": "",
+      "quantity": 1,
+      "rate": 1200.0,
+      "amount": 1159.59
+    }
+  ],
+  "subtotal": 91727.66,
+  "rounding": 17.59,
+  "total": 91337.0,
+  "currency": "USD",
+  "status": "Pending"
+}

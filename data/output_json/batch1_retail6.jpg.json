@@ -1,0 +1,36 @@
+{
+  "invoice_id": "51033885",
+  "invoice_date": "2020-10-20",
+  "due_date": null,
+  "seller": {
+    "name": "Haney LLC",
+    "gstin": "983-71-0760",
+    "address": "299 Lopez Turnpike, Larry Locks Suite 711, Boothland, OK 16934"
+  },
+  "buyer": {
+    "name": "Davis-Olson",
+    "gstin": "924-85-0788",
+    "state": ""
+  },
+  "items": [
+    {
+      "description": "Nike Shoes Size 7",
+      "hsn_sac": null,
+      "quantity": 5.0,
+      "rate": 8.65,
+      "amount": 43.25
+    },
+    {
+      "description": "DC Kids Pixie 3 Sneaker (Toddler/Little Kid/Big Kid) Color WHITE",
+      "hsn_sac": null,
+      "quantity": 3.0,
+      "rate": 55.0,
+      "amount": 165.0
+    }
+  ],
+  "subtotal": 208.25,
+  "rounding": 20.83,
+  "total": 229.08,
+  "currency": "INR",
+  "status": "Pending"
+}

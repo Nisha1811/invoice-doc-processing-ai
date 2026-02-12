@@ -1,0 +1,29 @@
+{
+  "invoice_id": "925318",
+  "invoice_date": "2020-05-17",
+  "due_date": null,
+  "seller": {
+    "name": "Griffin, Sanchez and Schultz",
+    "gstin": "eC74510000168",
+    "address": "56239 Williams Springs Apt: 931 East Nicolefurt; VA 69891 Iran"
+  },
+  "buyer": {
+    "name": "Booker, Orozco and Robinson Alejandro Horn",
+    "gstin": null,
+    "state": "New Robin TX 37271"
+  },
+  "items": [
+    {
+      "description": "e-enable vertical content",
+      "hsn_sac": null,
+      "quantity": 9.97,
+      "rate": 77.93,
+      "amount": 719.7
+    }
+  ],
+  "subtotal": 126.36,
+  "rounding": null,
+  "total": 628.84,
+  "currency": "\u20ac",
+  "status": "Pending"
+}

@@ -1,0 +1,50 @@
+{
+  "invoice_id": "133718",
+  "invoice_date": null,
+  "due_date": "2023-08-23T00:00:00.000Z",
+  "seller": {
+    "name": "DEFENSE & AVIATION WIRING (DAVWIRE)",
+    "gstin": null,
+    "address": "1180 Wilton Grove Road, LONDON, NGN 1C8"
+  },
+  "buyer": {
+    "name": "brian@brianbossierdesign.com",
+    "gstin": null,
+    "state": null
+  },
+  "items": [
+    {
+      "description": "3M 3ONF Fastbond",
+      "hsn_sac": null,
+      "quantity": 6,
+      "rate": 333.0,
+      "amount": 1998.0
+    },
+    {
+      "description": "NEUTRAL 5 gal",
+      "hsn_sac": null,
+      "quantity": 3,
+      "rate": 55.0,
+      "amount": 165.0
+    },
+    {
+      "description": "Respirator 8247",
+      "hsn_sac": null,
+      "quantity": 3,
+      "rate": 536.0,
+      "amount": 1608.0
+    },
+    {
+      "description": "Tape",
+      "hsn_sac": null,
+      "quantity": 1,
+      "rate": 72.0,
+      "amount": 72.0
+    }
+  ],
+  "subtotal": 9963.0,
+  "rounding": 0,
+  "total": 9944.0,
+  "currency": "INR",
+  "status": "Paid"
+}

@@ -1,0 +1,43 @@
+{
+  "invoice_id": "1N8CpQGmFzQxIIDx",
+  "invoice_date": "2023-10-19",
+  "due_date": "2023-11-21",
+  "seller": {
+    "name": "",
+    "gstin": "",
+    "address": ""
+  },
+  "buyer": {
+    "name": "BLUE SPARK DESIGN",
+    "gstin": "",
+    "state": ""
+  },
+  "items": [
+    {
+      "description": "3M 471 Yellow Vinyl Tape",
+      "hsn_sac": "",
+      "quantity": 8105,
+      "rate": 735,
+      "amount": 8135
+    },
+    {
+      "description": "Devcon 14210 5 min. Epoxy",
+      "hsn_sac": "",
+      "quantity": 10,
+      "rate": 7,
+      "amount": 70
+    },
+    {
+      "description": "3M 05440 Stikit Hand Block 5\"",
+      "hsn_sac": "",
+      "quantity": 1,
+      "rate": 135,
+      "amount": 8135
+    }
+  ],
+  "subtotal": 9963,
+  "rounding": 0,
+  "total": 9963,
+  "currency": "INR",
+  "status": "Pending"
+}

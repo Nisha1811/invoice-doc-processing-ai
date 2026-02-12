@@ -1,0 +1,50 @@
+{
+  "invoice_id": null,
+  "invoice_date": "2023-09-27",
+  "due_date": null,
+  "seller": {
+    "name": "SuPPL Sublecuo Navl Mumbal JJurisdlction",
+    "gstin": "6wP05889R",
+    "address": "Vashi; Navi Mumbai-400 703"
+  },
+  "buyer": {
+    "name": "M/s: KANODIA TRADERS PRIVATE LIMITE",
+    "gstin": null,
+    "state": null
+  },
+  "items": [
+    {
+      "description": "JAAAA SAFED",
+      "hsn_sac": "07131000",
+      "quantity": 180.0,
+      "rate": 6201.1,
+      "amount": 11161.98
+    },
+    {
+      "description": "VATANA",
+      "hsn_sac": "07133100",
+      "quantity": 30.0,
+      "rate": 10601.1,
+      "amount": 3180.33
+    },
+    {
+      "description": "MOOG DALL",
+      "hsn_sac": "07132000",
+      "quantity": 2,
+      "rate": 60.0,
+      "amount": 4440.66
+    },
+    {
+      "description": "CHANA",
+      "hsn_sac": null,
+      "quantity": 30.0,
+      "rate": 7401.1,
+      "amount": null
+    }
+  ],
+  "subtotal": null,
+  "rounding": null,
+  "total": 18908.0,
+  "currency": "INR",
+  "status": "Pending"
+}

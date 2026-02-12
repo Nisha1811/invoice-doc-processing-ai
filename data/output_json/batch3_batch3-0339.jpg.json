@@ -1,0 +1,92 @@
+{
+  "invoice_id": null,
+  "invoice_date": "2023-07-28",
+  "due_date": "2023-09-16",
+  "seller": {
+    "name": "ALBANY PUMP CO. LTD.",
+    "gstin": null,
+    "address": "420 HARRY WALKER PARKWAY NORTH, NEWMARKET, L3Y 8P5"
+  },
+  "buyer": {
+    "name": null,
+    "gstin": null,
+    "state": null
+  },
+  "items": [
+    {
+      "description": "110-10S SKIVED",
+      "hsn_sac": "S148",
+      "quantity": 1,
+      "rate": 57.97,
+      "amount": 57.97
+    },
+    {
+      "description": "TAPE-1-3/4\"x36Y",
+      "hsn_sac": "S228",
+      "quantity": 4,
+      "rate": 57.97,
+      "amount": 231.88
+    },
+    {
+      "description": "Pad",
+      "hsn_sac": "S7",
+      "quantity": 10,
+      "rate": 57.97,
+      "amount": 579.7
+    },
+    {
+      "description": "LOWER",
+      "hsn_sac": null,
+      "quantity": 3,
+      "rate": 57.97,
+      "amount": 173.91
+    },
+    {
+      "description": "3M 4955 VHB Tape",
+      "hsn_sac": "881",
+      "quantity": 10,
+      "rate": 57.97,
+      "amount": 579.7
+    },
+    {
+      "description": "1/2\"x36yds 8OMil White",
+      "hsn_sac": null,
+      "quantity": 3,
+      "rate": 57.97,
+      "amount": 173.91
+    },
+    {
+      "description": "3M SJ5306 Bumpon",
+      "hsn_sac": "S214",
+      "quantity": 5,
+      "rate": 57.97,
+      "amount": 289.85
+    },
+    {
+      "description": "Prot. Prod.",
+      "hsn_sac": null,
+      "quantity": 1,
+      "rate": 57.97,
+      "amount": 57.97
+    },
+    {
+      "description": "3M SIB 7448B Ultra Fine",
+      "hsn_sac": "843",
+      "quantity": 8,
+      "rate": 57.97,
+      "amount": 463.76
+    },
+    {
+      "description": "Pad 6\"x9\"",
+      "hsn_sac": null,
+      "quantity": 1,
+      "rate": 57.97,
+      "amount": 57.97
+    }
+  ],
+  "subtotal": null,
+  "rounding": null,
+  "total": null,
+  "currency": "INR",
+  "status": "Pending"
+}

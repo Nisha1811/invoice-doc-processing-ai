@@ -1,0 +1,96 @@
+zomato
+Tax Invoice
+ORIGINAL For Recipient
+Tax Invoice on behalf of
+Legal Entity Name
+CUREFOODS INDIA PRIVATE LIMITED
+Restaurant Name
+EatFit
+Restaurant Address
+30, First Floor, Laskar, Adugodi, Hosur Road, Bangalore
+Restaurant GSTIN
+29AAJCC0315J1ZQ
+Restaurant FSSAI
+11224333000060
+Invoice No.
+24WCHGBBOOO02615
+Invoice Date
+30/06/2024
+Customer Name
+Sarang $
+Delivery Address
+506, 560095
+State name & Place of Supply: Karnataka(29)
+HSN Code
+996331
+Service Description
+Restaurant Service
+Particulars
+Gross
+Discount
+Net
+CGST
+CGST
+SGST
+SGST
+Total
+value
+value
+(Rate)
+(INR)
+(Rate)
+(INR)
+1 x Chocolate Nutty Dates
+100
+35
+65
+2.5%
+1.625
+2.5%
+1.625
+68.25
+Pudding
+1 x Tender Coconut Water
+74
+25.9
+48.1
+2.5%
+1.203
+2.5%
+1.203
+50.506
+1 X Lasooni Methi Chicken_
+314
+109.9
+204.1
+2.5%
+5.103
+2.5%
+5.103
+214.306
+Bhindi Chana & Jeera Pulao
+Item(s) Total
+488
+170.8
+317.2
+7.931
+7.931
+333.062
+Restaurant Packaging Charge
+24
+24
+2.5%
+0.6
+2.5%
+0.6
+25.2
+Total Value
+341.2
+8.531
+8.531
+358.262
+Amount (in words): Three Hundred Fifty Eight Rupees And Twenty Six Paisa Only
+Amount of INR 358.262 settled through digital modelpayment received against Order ID: 5959943712 dated
+2024-06-30.
+Supply attracts reverse charge
+No

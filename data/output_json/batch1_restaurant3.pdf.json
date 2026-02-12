@@ -1,0 +1,43 @@
+{
+  "invoicing_id": "25AWACFV00000515",
+  "invoicing_date": "2025-07-30",
+  "due_date": null,
+  "seller": {
+    "name": "DIPNBITE",
+    "gstin": "UNREGISTERED",
+    "address": "Plot A-153, North Part Yojna, Ward 29, Ramnagriya, Jagatpura, Jaipur"
+  },
+  "buyer": {
+    "name": "Nisha",
+    "gstin": "UNREGISTERED",
+    "state": "Rajasthan"
+  },
+  "items": [
+    {
+      "description": "Cold Coffee With Choco Chips",
+      "hsn_sac": "996331",
+      "quantity": 1,
+      "rate": 76.67,
+      "amount": 76.67
+    },
+    {
+      "description": "Fried momos (8 PCS)",
+      "hsn_sac": null,
+      "quantity": 1,
+      "rate": 120.48,
+      "amount": 120.48
+    },
+    {
+      "description": "Choco lava cup",
+      "hsn_sac": null,
+      "quantity": 1,
+      "rate": 109.52,
+      "amount": 109.52
+    }
+  ],
+  "subtotal": 306.67,
+  "rounding": 0,
+  "total": 264.252,
+  "currency": "INR",
+  "status": "Pending"
+}

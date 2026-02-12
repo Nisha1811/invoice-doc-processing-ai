@@ -1,0 +1,29 @@
+{
+  "invoice_id": "7813674757121",
+  "invoice_date": "2023-09-18",
+  "due_date": null,
+  "seller": {
+    "name": "PSA POLYMERS PRIVATE LIMITED",
+    "gstin": "O7AAACPO762D1ZU",
+    "address": "DELHI,DELHI-110033"
+  },
+  "buyer": {
+    "name": "",
+    "gstin": "O7AEJ PB147 9D1ZS",
+    "state": "DELHI"
+  },
+  "items": [
+    {
+      "description": null,
+      "hsn_sac": "39033000",
+      "quantity": 0,
+      "rate": 0,
+      "amount": 594720
+    }
+  ],
+  "subtotal": 594720,
+  "rounding": 0,
+  "total": 594720,
+  "currency": "INR",
+  "status": "Pending"
+}

@@ -1,0 +1,37 @@
+{
+  "invoive_id": "94695871",
+  "invoice_date": "2020-09-05",
+  "due_date": null,
+  "seller": {
+    "name": "Mccarty-Carroll",
+    "gstin": [
+      "956-75-1374",
+      "927-95-2838"
+    ],
+    "address": "North Rebecca, MS 06595; Thompsonside, OK 01563"
+  },
+  "buyer": {
+    "name": "Matthews-Bailey"
+  },
+  "items": [
+    {
+      "description": "Blue Shiny Stone Floral Art",
+      "hsn_sac": null,
+      "quantity": 1.0,
+      "rate": 960.0,
+      "amount": 960.0
+    },
+    {
+      "description": "Dinning Table Top Marble",
+      "hsn_sac": null,
+      "quantity": 1.0,
+      "rate": 4356.0,
+      "amount": 4356.0
+    }
+  ],
+  "subtotal": 3960.0,
+  "rounding": 0,
+  "total": 4356.0,
+  "currency": "INR",
+  "status": "Pending"
+}

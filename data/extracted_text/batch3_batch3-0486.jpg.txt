@@ -1,0 +1,47 @@
+Invoice # 198201
+Email: brian@brianbossierdesign com
+Call: +1-623-777-9044
+Fax: +012340-908-890
+Client Information
+CARBON COMPUTING
+Address: 772 Queen Street East, TORONTO,MAM 1H4
+Call: +1-908-567-0987
+Email: info@clientdomain.com
+Payment Details
+Bill Amount: $2911
+Bill Date: July 25, 2023
+Payment Status: Paid
+Delivery Date: July 25,2023
+Purchase Date: Sept: 1
+2023
+ITEM
+Quantity
+Unit Price
+Sub Total
+Dynabrade 58410 ORB
+10
+S502
+S5020
+Sander 8"
+520 25" x 30 FT.
+$204
+81428
+3M 465 Transfer
+2 Mil.
+S12
+S72
+3M 504 Respirator
+3
+815
+S45
+Wipes
+3M 6800 Full Face
+8
+S98
+S784
+Mask Medium
+Total Amount:S5562
+Tax: $ 90 (10% on bill)
+Bill Amount: S2911
+Log
+Tape

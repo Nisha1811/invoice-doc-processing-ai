@@ -1,0 +1,66 @@
+Invoice
+no: 24119502
+Date of issue:
+07/14/2019
+Seller:
+Client:
+Harrison-Pierce
+Reeves-Holder
+6524 David Squares Apt: 694
+57631 Seth Crescent
+West Scott, IL 54611
+Johnsontown, AR 43485
+Tax Id: 925-71-7984
+Tax Id: 928-84-1675
+IBAN: GB96MICZ54927245864726
+ITEMS
+No.
+Description
+Qty
+UM
+Net price
+Net worth
+VAT [%]
+Gross
+worth
+1.
+QcoQce Wine Bottle Opener
+5,00
+each
+30,00
+150,00
+10%
+165,00
+2
+NIB Set Of 4 Riedel Wine
+3,00
+each
+24,99
+74,97
+10%
+82,47
+Glasses, Viognier Chardonnay
+448/5
+3
+Waring Pro WOSOB Cordless
+5,00
+each
+14,99
+74,95
+10%
+82,45
+Wine Opener Black Brushed
+Stainless w Charger
+SUMMARY
+VAT [%]
+Net worth
+VAT
+Gross worth
+10%
+299,92
+29,99
+329,91
+Total
+$ 299,92
+$ 29,99
+$ 329,91

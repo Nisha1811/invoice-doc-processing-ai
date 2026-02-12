@@ -1,0 +1,48 @@
+Invoice # 894550
+Email: brian@brianbossierdesign com
+Call: +1-623-777-9044
+Fax: +012340-908-890
+Client Information
+BOUTHILLIER & BEAUDOIN INC_
+Address: 4640 Boul. Kimber,St-Hubert,J3Y 8K5
+Call: +1-908-567-0987
+Email: info@clientdomain.com
+Payment Details
+Bill Amount: $3471
+Bill Date:
+8, 2023
+Payment Status: Paid
+Delivery Date:
+8, 2023
+Purchase Date: Sept. 8, 2023
+ITEM
+Quantity
+Unit Price
+Sub Total
+3M 1181 EMI Copper
+2
+S7
+S14
+Foil
+EPOCAST 1628-A/B
+S435
+S3480
+OFF-WH 4lb
+3M 3ONF
+52gal Green
+Drum
+S2589
+815534
+3M 233+ Perform.
+S8
+S72
+Masking Tape
+Dynabrade 8"
+S26
+8156
+Low-Profile Med
+Total Amount:S9791
+Tax: $ 90 (10% on bill)
+Bill Amount: S3471
+Aug:
+Aug:
